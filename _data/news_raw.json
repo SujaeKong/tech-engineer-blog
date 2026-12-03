@@ -1,14 +1,382 @@
 {
-  "fetched_at": "2026-12-02 17:11:24",
+  "fetched_at": "2026-12-03 21:16:52",
   "days": 2,
-  "total": 95,
+  "total": 90,
   "articles": [
     {
-      "title": "조달청, 인공지능 기술 제품 공공 조달 진입 문턱 낮춘다",
-      "full_title": "조달청, 인공지능 기술 제품 공공 조달 진입 문턱 낮춘다 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYkMyWHJKRDRoNi1VVVduQlZzNnVrSDdQbE9zRjU5N2ZGckpwd0J2Ujl4cGRfMWhjQXNmVUlzQmE4LUQ5bVV4dVJNNVNJYmpsazJqdFIyVU5OS1XSAWBBVV95cUxOTlJqLW1BUExVNUxQcnBNQzUxNkhTWUR4ZVdMZzVvZTFmRnFNMURWaFd1dG9vLW9nS3V6eXNqT0VtRGhuWHpCYlhvblRXQUw3blNKNTgweDl4TW1lcXRXbzI?oc=5",
+      "title": "\"대출 거절 이유부터 신용 개선 방법까지\"…어니스트AI, 금융 특화 ‘설명 가능한 AI’ 기술 확보",
+      "full_title": "\"대출 거절 이유부터 신용 개선 방법까지\"…어니스트AI, 금융 특화 ‘설명 가능한 AI’ 기술 확보 - 인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOXVpbWZ1QjNpUEVIUWozNU5tUkxNc3A1bTBZUF9MZ2hiSk5INnc1Y2JyOTk3MXM3Q3lUR3ZfRzFzZHB3Sklld0owcmZwVDlmb3NZdUVxbU1PdmFZdXRkbURMU1RLT3c?oc=5",
+      "source": "인공지능신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "경기도, ‘경기 인공지능(AI) 클러스터 커넥트 데이’ 2일 개최",
+      "full_title": "경기도, ‘경기 인공지능(AI) 클러스터 커넥트 데이’ 2일 개최 - 로봇신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KX1VSaWlfZGUtSFV1QUhVbkZEdjcyNTFGWHRwbG94bjRCcXBvVVVTNjVFbS1nYVVVQnhsOW1nQlNsU1c0QmY0dFlUWG90d3duTGhqRGU5ZFM3MDBvU2FCNHMycUZwUndQNEZJbg?oc=5",
+      "source": "로봇신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "AI 가수 ‘머무르’, 지상파 음악방송까지 1위",
+      "full_title": "AI 가수 ‘머무르’, 지상파 음악방송까지 1위 - 톱클래스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVVVZZEYwMV9XUzk1QnR2VGhZZmlpRVJYVFllT2JrZlJka1B1Q19MMGlUTktJVHAzZHh2TXBBSHN2R0drU2JPQTI5cEt3bVdNQ05MWHFlMzFHZ2M2WnYyZjdKeXE3SmdtUkwtcUd3?oc=5",
+      "source": "톱클래스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "인공지능･첨단과학기술 본격 투자로 '대체불가 대한민국' 시동",
+      "full_title": "인공지능･첨단과학기술 본격 투자로 '대체불가 대한민국' 시동 - 한국방송뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GSjUxWl8zWDJwSmZQdU1IdVMyUjVmbFZYaUpTZGY5Njl6aHJXX0ZIV2ZDaHlUWlo0SGN3bXlxWDNoRFZOeWdXV1oxQ3hteVpNTkJUU0NyUjlYTDg0bVE?oc=5",
+      "source": "한국방송뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[AIx소프트웨이브 2026] 해외 바이어, 韓 AI 솔루션에 관심…기술 제휴·공동사업 모색",
+      "full_title": "[AIx소프트웨이브 2026] 해외 바이어, 韓 AI 솔루션에 관심…기술 제휴·공동사업 모색 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNGcwZU5vMXJ1cTY4b2xvVXpUSXVCZ1lxZ1lQQWRsMy1SVGdYMmUyWXV2NHpLZklfVGNyMjlmUGUzVHVmcm1wTVlPcm12Zw?oc=5",
+      "source": "전자신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "AI 기술 품은 ‘세계의 슈퍼마켓’ 中 이우, 글로벌 주문 다시 불붙었다",
+      "full_title": "AI 기술 품은 ‘세계의 슈퍼마켓’ 中 이우, 글로벌 주문 다시 불붙었다 - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZcWJxR0J0WjEwTEp5YnZEQVgtMG5aS0ZWcWUtaGJPdE0zY1luZ1otNmRqOE9neGpMajVHWXVvY21zM2ptb193R3RQQk9yNGZQcWx5VWpn?oc=5",
+      "source": "중앙일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "KAIST, 상태 변화 정밀 감지 AI 기술 개발",
+      "full_title": "KAIST, 상태 변화 정밀 감지 AI 기술 개발 - 충청투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54RmxmZW93ejdRcm5FVFl6Mkx6TkFGc0ktQ0pUdGVKQlR1aTAyRjdRNjhINzE1blBsZ0I3RTJ3dU16LVUzdlBFbVR0bElmaXBEUFYtMGNGaWtZMGRIR21lT0tWXzRWb0x0aHBHU1Z3?oc=5",
+      "source": "충청투데이",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[고삼석 칼럼] CES가 보여준 AI 기술 트렌드와 미래",
+      "full_title": "[고삼석 칼럼] CES가 보여준 AI 기술 트렌드와 미래 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40cXBBWk5SbTJCWml6TTVLSnA4aHNIQnNxRW9IRElnSnZ1bG5SQWdpVzdPalFLUUF1M2RKZVBQcm9iLUxwai0tbl95cmNfWjZpQV9iOFh3?oc=5",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "의정부시, AI 기술 실증·대기업 협력 성과 공유…첨단산업 성장 기반 강화",
+      "full_title": "의정부시, AI 기술 실증·대기업 협력 성과 공유…첨단산업 성장 기반 강화 - 파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrWWpJRmlKYVdKR2oxRUFEb1RxeHBHaG9iTUhkRFVBVEY1Vk1MbjlkR2JCSG9Uek9WRDVXRkFLNW54SWxaa1ZKZ245NmxHTC1ZS2M0NGR6RDVJbG5pVDM5QlBpazlFZEJJNUswSQ?oc=5",
+      "source": "파이낸스투데이",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "의정부시, AI 기술 도입부터 대기업 협력까지…첨단기업 키운다",
+      "full_title": "의정부시, AI 기술 도입부터 대기업 협력까지…첨단기업 키운다 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OU01ZUnlYcTJpTnk3QmV3NFFhcU9oQlE4X280M2dpRVVxNEo5Y0Y3QThjWFRPaDhONTZYOEZrOHhnU3JzODhOeGtoNUNoT28zY2fSAVNBVV95cUxNX09XNE84anU4d2REU0U1YmtybFJnWEZzUm55OWlvYTY2WWlTSDN3bzRUaVFpYTRrc1JYQ2p2dnNKSDVKMWxGRmctOHROTEZPTEJVOA?oc=5",
+      "source": "서울경제",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "\"디지털 보안 새 위협 속 포스트 양자 암호 표준으로 전환해야\"",
+      "full_title": "\"디지털 보안 새 위협 속 포스트 양자 암호 표준으로 전환해야\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VMGdQT1QyRlV6anBXYUJBekZDUkFxV3pBUGlNSXFjVk9acDJCbVpNamtZbFpnZEtjUExtNHFXLXVSSEk5NXppaWhUTmc2SWxET3B1djVua1V0SWhPYTY0ONIBeEFVX3lxTE9vMV9MaWpXWXdySi04bDBrdW9sb05NX0tmOGJkNHBiYlZpYWJ4MHdqdTVZVV9lOGxTVlVVVFM2amE2R1lrd3FSYnBORzBkbUVLdldMZ0FsWU9lYnppOWpQb0NFVG85NUxhbUZpRzhpc2hmY2o1ZzRKeQ?oc=5",
+      "source": "뉴시스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "아이티센엔텍, 차세대 한국군 지휘통제체계 AI 기술개발 참여",
+      "full_title": "아이티센엔텍, 차세대 한국군 지휘통제체계 AI 기술개발 참여 - 아이티데일리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyOHpiR2ZXTUZhRUZGRVVfQV8zRGFWTE4zX1lEaVNXYkFMQm9vTUJ1SFpSdVNVa2RETXVkRkhVMzRuQkg3bUE4OEh4eW1yeDg3Wm1MY0t5bkktS0xnZ2tBRTZvQjhVQVVz?oc=5",
+      "source": "아이티데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[직업혁명(65)]새로운 직업 'AI주치의' 2만명 탄생한다…청년과 중장년의 협업",
+      "full_title": "[직업혁명(65)]새로운 직업 'AI주치의' 2만명 탄생한다…청년과 중장년의 협업 - 뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwSU8yWF9vT25hLUk2elpmWXhDV0wydWZ1ak90UEctLWlEYXdZbWhISjQ1bXQ2MnF5V21HbWpvMURCSVo5ZUYwcGg5dGs3UWZib1VUQ0FLQUxBWVlhM2c?oc=5",
+      "source": "뉴스투데이",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "의정부시, AI 도입부터 대기업 협력까지…2026년 첨단산업 스케일업 성과공유회 성료",
+      "full_title": "의정부시, AI 도입부터 대기업 협력까지…2026년 첨단산업 스케일업 성과공유회 성료 - 뉴스21 통신",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dWJjOHRrSjVlUlVWRXhQY0dQV1NZaFJ0LU4tQ0pCM21hRk9jajlKczhGMkFvRG9VZkR1NmVxVU5GZy1GaWRjNGRLaDBURzY3dGhZLVlB?oc=5",
+      "source": "뉴스21 통신",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "영국·인도, 에이전틱 AI 산업 현장 실증 본격화…AI 안전성 검증부터 기업용 ‘AI 두뇌’ 구축까지",
+      "full_title": "영국·인도, 에이전틱 AI 산업 현장 실증 본격화…AI 안전성 검증부터 기업용 ‘AI 두뇌’ 구축까지 - 인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GSWZ6b1hjZGQ0dE4zUDBVbVNUbFdKLS10SWVUY1ZJc0lnejZrZml6ZzJtVWlTRV96eVN0OXBXNVdwREgtZS1SZUpNMmk1blpycy1sMHhqZldfSTRVUnluTGRvblNMSlk?oc=5",
+      "source": "인공지능신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "한국인 영어 발음 오류 잡는다…위버스브레인, 자체 음성 AI 기술 고도화",
+      "full_title": "한국인 영어 발음 오류 잡는다…위버스브레인, 자체 음성 AI 기술 고도화 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSYlJtbXZxN1h4QjBvUDF5YkY1QnpCWEhNVmlsdGVOdTZndVJEdG14a3lyZHJySFlCdnNYRTBTbnk2b3JXNGpyYUFGQlhuVEtxcGV0Q3R3?oc=5",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\"",
+      "full_title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OHNrbjNEajR6NjZCWEQtNTBMcGJtOXJzRmVBNFVLek9fay1qX2pibG1VSjc5YzZJS04wcGZIQWMxMEdHWnB3S0oybi12TlM3WTJZQ1RwMnRWZm_SAWBBVV95cUxOU2pZdWM1WUxYdVJMcjUydFdCaGhmR1hyV0pCMnB6TlpCT1BkQUdNMnF6cWFiejdrU3NjckRISm00Q3p0MEY1NmczakRsOVdBTkFuOFFfb2dldXdILThHd2k?oc=5",
       "source": "연합뉴스",
-      "pub_date": "2026-12-01",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
+      "full_title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SRzBjVklGSE9RcWxoaEw5a0dQWHJwV0lFVGtJRnUyak9PWGI0V01Sc1FIOElkSUdVajlHV3c4bVZYZEx5dWlOWDhRZ2N4dHJFNlR1REJSLU14RGfSAWBBVV95cUxOeXd2aWZJZjhYWHctWDFNTjNseE1NSHRDWEVLUEw4Z3p0RVc1TGNtYWNCUnhVUGZpOFlLZkQwZ3djR000dnJmcThERU1WRWJpVlo5eE45U0R6bDBCWjVHeDE?oc=5",
+      "source": "연합뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "퀄컴, 아태 스타트업 15개사와 엣지 AI 기술 공개…한국 기업 5곳 참여",
+      "full_title": "퀄컴, 아태 스타트업 15개사와 엣지 AI 기술 공개…한국 기업 5곳 참여 - 월요신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55SjFBLURJTWo5TjhOTHdFWmtlZkxNWkhTb0NtZjMtOXJIS1dqWTltdGN0WThUWTZwU2Qxc0RKQzVoWmM4eDJHYXFfVDBscFJzQ2Q4MjkwMVdJMHlxenhjSHNBNFRtWlB3VXc?oc=5",
+      "source": "월요신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "AI發 암호화 보안 충격…기술주·은행주·비트코인 급락 [월가 업&다운]",
+      "full_title": "AI發 암호화 보안 충격…기술주·은행주·비트코인 급락 [월가 업&다운] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kek1BcnlSM2xpMHlrVzJBWm1XU2ZWSGpSRjFyZjZuM3hvNFlRU0twLWpVUXdIN1hEM0xWV2hUUmxxRjlDRl9NdV9yRHNIVkJGVTkxYnlaWmEyUQ?oc=5",
+      "source": "한국경제",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "\"AI발 암호체계 위협에 양자내성암호 전환 가속 촉구\"...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명",
+      "full_title": "\"AI발 암호체계 위협에 양자내성암호 전환 가속 촉구\"...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명 - 인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pUU9Kam1sUzhoNUhOTnZ1ZnBiNTdCYzluV1JtVUp2c1BTc3hXY094YnlPYTA2OUU2MUp3Y3hKN0VhUmtmMjVpbW9WSFJheUVvZ2Njb1RvZGZSMWF3VTBSMngxRjBrS2M?oc=5",
+      "source": "인공지능신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "AI가 혈관 찾고 로봇이 바늘 찌른다…채혈 자동화 기술 개발",
+      "full_title": "AI가 혈관 찾고 로봇이 바늘 찌른다…채혈 자동화 기술 개발 - DongA Science",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aNllBQkpoMUxQVTFmMFFlUld4Ukpsc3dUTzV6aDF0UWp5T1FvaVNmTHBGeHlNbDhKTVdsNVBuMVZOWnpSRWJnbk1NNk9mOTZlcjRfRg?oc=5",
+      "source": "DongA Science",
+      "pub_date": "2026-12-02",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[12월의 만남] 최경진 한국인공지능법학회 회장 \"AI 악용, 기초 프로세스 재정립으로 방지\"",
+      "full_title": "[12월의 만남] 최경진 한국인공지능법학회 회장 \"AI 악용, 기초 프로세스 재정립으로 방지\" - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRFk1SzMtSElnNHFPTTFScTljMmFTcmxRNTdZeU9aajFiS3QySGNqd1lPcy1CUk5MMGQ2WE50a3A5MFNnY3BUQjhDdUsyekxYTm43b19UU1dUcHd2ZzBheTlLZFo1ZzFPb09fcUhSakE?oc=5",
+      "source": "신아일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "AI 발전에 기존 암호화 기술 위협…은행·스마트폰 보안도 영향받나",
+      "full_title": "AI 발전에 기존 암호화 기술 위협…은행·스마트폰 보안도 영향받나 - 라디오코리아",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRmh0bDYwS1pOR2dxbGd4WV9IQ1NHSXZzc3Fmd1VUYkNFOTRwMGdwTzhpemZiMV95azktb0FnNy1HWFpXajhRcVdGWllFeWd0RzZhblgzOTd5R3pfM21tM3VLVmQ?oc=5",
+      "source": "라디오코리아",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "울산-강원-경북 ‘인공지능(AI) 초광역 지능형 도시권’구축 맞머리",
+      "full_title": "울산-강원-경북 ‘인공지능(AI) 초광역 지능형 도시권’구축 맞머리 - 뉴스21일간",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Xc1NMV2VfT0V3dGdQT1hYSzFpMTVmSHhlekNWQXhpTW1nOEtwazhVTFQ5c0V4Vy1uRjduVEFfc2pXbF9oX0IzM3VWZFNSZw?oc=5",
+      "source": "뉴스21일간",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "빅테크들 ‘AI를 감시하는 AI’ 기술 개발 중...실효성은",
+      "full_title": "빅테크들 ‘AI를 감시하는 AI’ 기술 개발 중...실효성은 - 이코리아",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93OGk5ZXdTWmJuck5HdFhLcnkwQ0RLcWZUOW44NklVRHVqMzhobl9pdnVqUG1jc29xN2gteDJnS0ROcWxJZllqZnFaZlg4b1QxYVBNU3UtYkR4VjZfZzMzanJZdjhqby04MDlLU3luaw?oc=5",
+      "source": "이코리아",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "부산 AI 산업 육성 제도화…글로벌 허브 유치 기반 확보",
+      "full_title": "부산 AI 산업 육성 제도화…글로벌 허브 유치 기반 확보 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9reG1uaE1IVlVfdzFCXzFlajRFNHZKYkdiSUR0NXVNUU5Mb3VRbVNHM3dYVnU2elNTV2stQWM1UXRxQTVTS1djQjRJR1VZaXM1ZDY1SkR2aThnQ3c?oc=5",
+      "source": "에너지경제신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "시마AI, `CES 2027`서 클라우드 없이 구동되는 피지컬 AI 기술 시연",
+      "full_title": "시마AI, `CES 2027`서 클라우드 없이 구동되는 피지컬 AI 기술 시연 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FMkpZaDl3SmNjY2lvYUZwclE2bV9NZHN2ZXktVmJYbGg2eFB3TXhIeWdvTHk0bk9mb0g3NW1ZeUNiUE9NN01fYnpxV3QtMkZaQXlLc2ZwZ1hTcjZKNUR4SWFZdEI?oc=5",
+      "source": "디지털데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "미 정부 “AI, 암호체계 안전성에 영향…양자내성암호 전환 서둘러야”",
+      "full_title": "미 정부 “AI, 암호체계 안전성에 영향…양자내성암호 전환 서둘러야” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DRzYtQTVBeVg5c2FkTG1aSjF4cWtCeENERUhhX01mRHVDTDNvOHh4N2c2N1ZaZzhGREZkMTJ2Nzh0WklUYW5fOUNtQzl4RmJSM21OQXNBdmtFTFV4c1F5ZUVrLUxQQ0ZMb045Y04yQQ?oc=5",
+      "source": "한겨레",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "울산항만공사, 인공지능ㆍ정보통신기술 융합 인재 양성 박차",
+      "full_title": "울산항만공사, 인공지능ㆍ정보통신기술 융합 인재 양성 박차 - 일간투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRjYxYVZvelFPVVE4elhKOXJfSXJRWml1SklwQWZEOVRlZUlWWEtxNURJeUxZenhrTVN0Z0piNWhpdzNYcklQVzV3YVd2RzJmRGRFaEJMY2lwdkx6eG1BQ05TMTlDVjNjbkNF?oc=5",
+      "source": "일간투데이",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "드론 파괴하지 않고 ‘눈’ 멀게 한다…도이치텔레콤, 방산 기술기업 바네아 디펜스와 AI 기반 광학 드론 방어체계 구축",
+      "full_title": "드론 파괴하지 않고 ‘눈’ 멀게 한다…도이치텔레콤, 방산 기술기업 바네아 디펜스와 AI 기반 광학 드론 방어체계 구축 - 인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LMnRfTHlLdUk2ZnB2cm9jTGZmcW54Mms3WFF1LWl5dHZyNHhFMlc5TGlFbFNrZ0hSOTg3TDBVMkY4NzZVbGxxa2dEdmN1elJweVBndVVPQ2NSUW53MGZEU0NJVjlUVEE?oc=5",
+      "source": "인공지능신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[SK 인사①] 최태원, AI·기술 인재 전진 배치…최윤정 그룹 경영 보폭 확대",
+      "full_title": "[SK 인사①] 최태원, AI·기술 인재 전진 배치…최윤정 그룹 경영 보폭 확대 - 대한데일리",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVE1acEFkei1XM1hwMm9MUHVyNFRVdE4yZllfTE42RWhlNVJiQUdINUxJcHVVbDV3UWcxa2thWnFybmYzZldRNzV3THd0YmFobGlrbHJBeV9yS3A5MjBPejZZVzg0ejZFQVhz?oc=5",
+      "source": "대한데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "비트코인 5만1천달러대로 추락…AI발 '암호화 붕괴' 공포에 2년來 최저",
+      "full_title": "비트코인 5만1천달러대로 추락…AI발 '암호화 붕괴' 공포에 2년來 최저 - KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZVnJ2cE1RZzdjS0JTYWFtYXl5dUtjbk5ZVmdOWklNZ29VSHhQZ1ZSUGhwYlNrbGR1Mjl2MXZzOFBiVWlOWGZaYkE3dWR1Uk9TYmxjSXFTd05PVGx4YUtzRGdRS1Q0UXJWc2g0elZDUVBqdw?oc=5",
+      "source": "KB Think",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "경기도교육청, 인공지능(AI) 행정혁신 성과공유 및 역량강화 연수 실시",
+      "full_title": "경기도교육청, 인공지능(AI) 행정혁신 성과공유 및 역량강화 연수 실시 - 김포시민신문",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ka2JWQjFBeENtRTRDV2Q1VVV3ZGwtekxfU2M3c0J1WHNZRHl6NWtxdV82TzlWS1dFMERZNlhFTWZxZw?oc=5",
+      "source": "김포시민신문",
+      "pub_date": "2026-12-02",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "베스핀글로벌, 소프트웨이브 2026 참가…실행형 AI 기술 공개",
+      "full_title": "베스핀글로벌, 소프트웨이브 2026 참가…실행형 AI 기술 공개 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53YjdsUVpjVUpkejViY3lmTE5TakszanhCX0dwang1Zk1VOVIxSVpzWlFGZXYyMWZkM1Jvc1lXdkx1c3VhXzVIVVN5T3loM0xOcmZwcHBNZGZGampTSjF4RndwTW8?oc=5",
+      "source": "서울경제TV",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "남부발전, AI 앱 63종 확보… 스마트 발전소 구현 속도 낸다",
+      "full_title": "남부발전, AI 앱 63종 확보… 스마트 발전소 구현 속도 낸다 - 에너지데일리",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RzFacS0zNk9ydnBvUUthY05fZkYzNEZtck5LV0NZRkdlRWVEWmp5eng3Q0J1QXhnc1hJeVVRdjhwcXpQSHJ4OG5HR09KemV2YXJGa2E1X1NBRUwwenBnU1lwQlBmVlRGTXpoajNBMXMyQQ?oc=5",
+      "source": "에너지데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "춘천 후평산단 바이오기업, 인공지능 전환(AX) 성과 공유",
+      "full_title": "춘천 후평산단 바이오기업, 인공지능 전환(AX) 성과 공유 - 강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cFRzdzNXY295cXdicFpidEFhRy1iSFJSQnhYbkg2MDBaUTNQQkhDS3dJNWFMLW40UDRyb1JRbGRYMzM3ajFJQmZfVTFIZm9hMDZqTTlBYThEcW8?oc=5",
+      "source": "강원일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "빅테크 “암호체계 전면 개편해야”…비트코인 11% 급락",
+      "full_title": "빅테크 “암호체계 전면 개편해야”…비트코인 11% 급락 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpOGVaRW8wWDR6eml5d0NKbUN3ZFZ3UDZlNDFVVEpXRjNkU3NvdFhBeHlBa2pJNjFzZnZ5dHdtM2NoRHpyemJZR3o5cjNmQzM0cnfSAVNBVV95cUxNYllEWE55SFFqT2lUb2g4dUdrNW9TSU1JaGlfRGRGYVROa0ZpRHgzSndzNTV4RWg2QkJvR29oVnZtNEVsME1zcmV5NjBHYVRLYkFDMA?oc=5",
+      "source": "서울경제",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "전기안전공사, AI 협의체 출범...전기안전 업무혁신 ‘가속’",
+      "full_title": "전기안전공사, AI 협의체 출범...전기안전 업무혁신 ‘가속’ - 에너지신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5od3NEZUdkd2gzczZDRWh6NVR5ZkJfUGtkNmZqLWdmMFNxS1ZaUzQxWGdKMEFnOHM0VldQbG40WXk5ZVFJUTBTYVltb2hQT0JrUE5fYUkwTTFqM3JqVDUyNXZJOFFvSFVEREFsRGV4Z2k4QQ?oc=5",
+      "source": "에너지신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "“냄새로 마약·유독가스 잡는다”... 일리아스 AI, 스마트해운물류 창업 최우수 평가",
+      "full_title": "“냄새로 마약·유독가스 잡는다”... 일리아스 AI, 스마트해운물류 창업 최우수 평가 - 특허뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oZlVaZG9kQXFGQ25PYUtVWFZkcmJSTFNNeDh2TXlEZEdWSEpsUDd4UDZ0NjJaUTZvVjV5R2laU0d6bmY2b2ZDUg?oc=5",
+      "source": "특허뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "대구도시개발공사, AI 안전점검 모델 자체 개발",
+      "full_title": "대구도시개발공사, AI 안전점검 모델 자체 개발 - 타임뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EWHU0RjgtdTVlWldXNWh3aU1jVWZEd0hvUG1ISWZoTHczYk1MZTVvZHFXdS1BbUxUOXRCNWROeGltLWJ1R0s5XzJyMFdNajI1SmJOcA?oc=5",
+      "source": "타임뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "대구도시개발공사, 드론·AI 결합 안전점검 모델 자체 개발",
+      "full_title": "대구도시개발공사, 드론·AI 결합 안전점검 모델 자체 개발 - OMATE 시니어",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OamRPV0p3a2g5Q1BEUVY2cjZDeFk3MTgxalV1WFR0emxVOU9YTm9ST3hSMGpoVWtYcy1uSmNfS0NXQ3dPMTFBcUpkYmg1Nk8xWkswUlZMWThBRWN0MTk2U01ZbF8?oc=5",
+      "source": "OMATE 시니어",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "부산항만공사, 스마트항만 국제 기술혁신포럼 개최… 진해신항 AI 기술 공개",
+      "full_title": "부산항만공사, 스마트항만 국제 기술혁신포럼 개최… 진해신항 AI 기술 공개 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXOTgtV19pT25YMDdLX1JabjJtV1R1WmlSczN4d01yNTRZaV83MmpXUGI3MWVmS1R0NjBDYjhnRG91ZmVqVkR6Wm5JRDFBSXhqMzJlSkhqMUdOQQ?oc=5",
+      "source": "브릿지경제",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "중부발전, ‘대한민국 디지털AI경영혁신대상’ 과기부총리상…발전현장 AX 성과 인정",
+      "full_title": "중부발전, ‘대한민국 디지털AI경영혁신대상’ 과기부총리상…발전현장 AX 성과 인정 - 부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsTVVpVUtWVTFSbFNGbVdPR2tuRDNXanV0YUFVcS1VYWlRQWh0ZmtIYjFNX2tFLUZnV3pTeEZfR190d2hYQ1hmUWZON3dIc3hycVAzMHFvenVKcmZjX2xlTjFYUXdheGpGWnlWQ182dnI3STB1?oc=5",
+      "source": "부산일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "“인공지능 시대의 사회체육 모색”… 중앙대 박성제 학장, 한국사회체육학회 제19대 회장 취임",
+      "full_title": "“인공지능 시대의 사회체육 모색”… 중앙대 박성제 학장, 한국사회체육학회 제19대 회장 취임 - 팝콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNlRJZ0w0MjBEMEZLbWhGb3JjUUVfWExSUXhRcmplOGIwYWJjZEp5QkRla082TkFXbU9fU3BnMGpweFBId05WZm4xalAzWFZpRmJ0OWh2ZlFYc1FRVVA2ZkxPUFhIaU4tOFBJclBB0gFyQVVfeXFMTUVjTVUwRWZwaElmRWhmUFdKdnFNZk5WTTZ1NUdLVTFTU0NrSFBjOUhRaGRIbXZaa3RLV18tVEo4b3Z6a2NhVmJaRWpRaVNnYVI1RnowSnhFalNpR0Y1ZnItZmhaN1FZeDdQUHd0WGhNNTdB?oc=5",
+      "source": "팝콘뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[美특징주]가상자산株, AI발 암호화 기술 보안 우려에 주가 동반 급락",
+      "full_title": "[美특징주]가상자산株, AI발 암호화 기술 보안 우려에 주가 동반 급락 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXJmMl9VUjU3OEJ4MWZmUkY0eVJVODI2ell2aGY1dF9TX1dIRThoc3o4RV9vbjVKbFlKSm5Nb0Z1MmxJbEJnOC13MFpVaWhqTFNfV2hMSG5jTnczcGZlMGVNcHVfcWdNQmVwb0JrTzJKcmNxU1duYTA5YmpvdUp3dw?oc=5",
+      "source": "이데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "문체부, 광고산업 발전 유공자 16명 포상…AI·디지털 혁신 주목",
+      "full_title": "문체부, 광고산업 발전 유공자 16명 포상…AI·디지털 혁신 주목 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HQjhfS2xZajNoNmV6OEdsRUVnenU4RTdrWmROUTdZYUw0dGY3MFlZWTFxZ2Uzdk5SNEgxTV9pVmI2Q2xoU05iTUhBTUFpNjNmYXdGME9B?oc=5",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
@@ -20,107 +388,99 @@
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "인천광역시교육청, 학교로 찾아가는 인공지능(AI) 체험 페스티벌 운영",
-      "full_title": "인천광역시교육청, 학교로 찾아가는 인공지능(AI) 체험 페스티벌 운영 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOWluYW02ZzNBcnJtU19vVEs4S3VyeDlnNV92bjl2b2lhcGlzdzZ6RHZkTjMxMG5lZnJEUUUtN3FaTFQ2THJTeVNxVEJJRHBUbENBSkZWUU42ZllqVjl0MS1JOEM2b25QaEI4?oc=5",
-      "source": "일간투데이",
+      "title": "전주공고-제조혁신피지컬AI협회, 실무형 기술인재 양성 협약",
+      "full_title": "전주공고-제조혁신피지컬AI협회, 실무형 기술인재 양성 협약 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ORkhRLVJ1d2txZzA0NXZoQzlSNkVGZUlmVGtGRVhabDVCTVVZakoyTWJwZF8wc1lrTERQcVlrWWtVT2JGQTNGLVpaYTloTDhwZ0NJczdfbnB6b2vSAWBBVV95cUxNeXFQOXY5ZUx5VlZocEJySmtJazYyeGk0NkFYV2N2NHdDTnN3SzZYM1cxaEI0aVctaUh2V0ZteTFoMmxoc3dmbzlGQTY5YzJXSXVRdVRVUGpQODB1Z2g1V1k?oc=5",
+      "source": "연합뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "프랑스 마크롱, AI 기술 자립 위해 유럽 기업 소집…ASML·미스트랄, 컴퓨팅 역량 공동 개발",
+      "full_title": "프랑스 마크롱, AI 기술 자립 위해 유럽 기업 소집…ASML·미스트랄, 컴퓨팅 역량 공동 개발 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TcGNYblJQWVBfdGlsaEJaV1lHX1BSY2M0aUl5YXhJWVczYzZfU19BVGJmeF9jRjNfd0l3Z1BhVnVDdk5GNlBZZUZOVFZfTzJ2bllGSEZfWkNDVXo3VVllR2t6ZlQ?oc=5",
+      "source": "디지털데일리",
       "pub_date": "2026-12-02",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "서강대MOT-LG CNS, AI 시대 미래 인재 양성 협력",
-      "full_title": "서강대MOT-LG CNS, AI 시대 미래 인재 양성 협력 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHWXhEb3NzZkxwOXc3UURZZkRXY2lyMjdGRVp2WURDYm44SnN3RklHNmRDcndjZTRsSzBXdngxS3p3bFNmbnpfQ3B3Yl9yUQ?oc=5",
-      "source": "전자신문",
+      "title": "한수원, 원전 안전부터 AI까지 20대 핵심기술 공개",
+      "full_title": "한수원, 원전 안전부터 AI까지 20대 핵심기술 공개 - 경북일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMm5PaGotQldqQkRGbWFwdzhGdFRiUDhPYkJ2cm5ZVmtFVmFBMXZJeU14elJ5M1BaVEtsYmxQWEpCTDJkTlE3RjMtMVVzM0JaeHAzaDBWZGFzM0FTcWV2b2FPb0ZUZzkwUXFqMGFBdw?oc=5",
+      "source": "경북일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "GLO Pick｜중국, 휴머노이드 로봇 전장 투입 나선다",
+      "full_title": "GLO Pick｜중국, 휴머노이드 로봇 전장 투입 나선다 - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02QmFDWWY5RFVSZlk0VDVSbHJUVkVjRUtyZE00dFYxbE5NVjRkcXpJTjJaTkh4OVlvS0JqaVZ6SW1MX1FHQXNUUWVFOXRfS1pseU5YSXNTdDJzTkwtVllJYzgtZjlHYkhYVnc?oc=5",
+      "source": "OBC 뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[美특징주]사이버보안株, AI발 암호화 기술 위협에 보안 수요 확대 기대",
+      "full_title": "[美특징주]사이버보안株, AI발 암호화 기술 위협에 보안 수요 확대 기대 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS0hLbF9uT3FpbXM4Mi16bUpQWXBvazZ0OVp2SlZvaUFDTWxoSVRMWl9VZGx1ZGptWUVZR2dZanFFYktYNF9kZXRjVzV3N3NjYVdoQWFVVWFlNjNqT1hhZFM2X0dzZDczQ2lmTUVfWTNNM3E0VXVYeDJUMmdfWVphcA?oc=5",
+      "source": "이데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "주택·수주→AI 기술·생산성 경쟁으로···‘진화’하는 건설업",
+      "full_title": "주택·수주→AI 기술·생산성 경쟁으로···‘진화’하는 건설업 - 이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RUVFlWWJQaHhTbW4yWEg1WlRGRjRKcDJVS1NSemRCNGJGc0FkWGVxdlBKZm8zS1laQjVIQTVScmotWjZ6X2drUEVCMHNxb0JRSTgzVENvOXUyRmdNamE4Qlh2OWpVUFdNY2Ezcmx6UTnSAXRBVV95cUxPN2Qxa1Q3TnpKNWZ3dWMwNTBncnd6RkxtZVNqRDdDbDJVZ2ppbUw3WURaZXZyeHVzQmpUaDRQbFZQSzFEWlhRajJsalZud1RnUG1WM2V5Z2JBNVV3SkppRmtldUYyQ05PR19xemxoZ1pqeFB1Zg?oc=5",
+      "source": "이뉴스투데이",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "부산대, 양자·AI 기술 활용 지역산업 혁신방안 논의",
+      "full_title": "부산대, 양자·AI 기술 활용 지역산업 혁신방안 논의 - 부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RenNMYUZ6NHBTV1Nvb0tlTFFiZU51enFqeWVKUGl4TkR5bnpEeThFUkZ0LXZQQ3hBTHFfOE5Kb21ERmkyZVJpdzAwa3pZcWl4TXUyNTQwZlVkOGwzQWtkUzFyWUlqLU5SdWVHQ2NMTW9MZlNw?oc=5",
+      "source": "부산일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "용인특례시, 인공지능(AI) 활용 행정혁신으로 ‘2026 지방자치콘텐츠대상’ 대상 수상",
+      "full_title": "용인특례시, 인공지능(AI) 활용 행정혁신으로 ‘2026 지방자치콘텐츠대상’ 대상 수상 - 한국시사경제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XWFZCLWtKeS1VOUc3VEV5ZVBmNURLcFFNbmU4UHNiVUFLMWpOWkFqeDJ3bHg2TUl3LTNKT2tacWJhaWlscUw4Y0pjTWF1aUg4b3BOb2tzdU9zZU5wcnNIQ1E1anJvajRhMUE?oc=5",
+      "source": "한국시사경제",
       "pub_date": "2026-12-02",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "AI 기술에서 서비스 경쟁력으로…‘AI서비스 G1 대한민국’ 추진본부 출범",
-      "full_title": "AI 기술에서 서비스 경쟁력으로…‘AI서비스 G1 대한민국’ 추진본부 출범 - 뉴스후플러스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tQjJyMHJWdlBMd201R1hJVVM3MHo5WU5mZ1czSnQ2djhac3k1Qlhxc3VFUDl1SnpsRkR0UHVaTUlOdzJyLUlNNGRBLXJOODRhRUNlUkEtZm9NdjhRWGNWX1BLbUxaR05NN1hCRmln?oc=5",
-      "source": "뉴스후플러스",
-      "pub_date": "2026-12-02",
+      "title": "기보, 생성형 AI 업무지원 ‘아이보(AiBO)’ 현장 체험단 운영",
+      "full_title": "기보, 생성형 AI 업무지원 ‘아이보(AiBO)’ 현장 체험단 운영 - 부산경제",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mcUVFSUdYNVdDSHEzZ0hOWXRIdnNkOVExN3pTTTZEaWI1T0JoUkM4U3ZEN3pZbHpOd3RyaGNEVm5nRExqRm1CdG1zSHBReHRsTEV2djVQdXFFYzVq?oc=5",
+      "source": "부산경제",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "의령, AI 기술 접목 빵빵버스 10일부터 운행",
-      "full_title": "의령, AI 기술 접목 빵빵버스 10일부터 운행 - 경남매일",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YclRlVV9HNVRkbFdpaWtBTVNmNF9vY0toLS04NkZDSTNycXhhSXc2Mm81TENDcTFyTmVVbEduTXplLTFfb0xvazEySktHbXAwU1B3NDREcEJHa0tQLTNoV0xZTTVmMmFBWVE?oc=5",
-      "source": "경남매일",
-      "pub_date": "2026-12-02",
+      "title": "[신간] 넥스트 한류 청사진 담은 'AI와 한류 기술' 출간",
+      "full_title": "[신간] 넥스트 한류 청사진 담은 'AI와 한류 기술' 출간 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZVUMwenVyQVFSV0JRbDRMcmNsMktaLURqdFd5S3dWSmZxN1B2dkM5c3hXYjF0T2VVXzh2MHozRVhmcnR3OURsWk9JVFE1NHg1d0RZZTZB?oc=5",
+      "source": "지디넷코리아",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "예진, 공공 AI 데이터로 오픈 모델 고도화…K-AI 리더보드 중소형 모델 1·2위 석권",
-      "full_title": "예진, 공공 AI 데이터로 오픈 모델 고도화…K-AI 리더보드 중소형 모델 1·2위 석권 - 인공지능신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WT1hnNXVoYTlOTzVzWjNwaDdDNThkcm40cm96MTNXaDRqZ19LSm04ZWxWbzA5MXVmdEo4R3JxaF92MWVDcE0xNlYzVUpRUWpMZnZ6RGNtbXJEVmlNUXJmeE5RNGhTUG8?oc=5",
-      "source": "인공지능신문",
-      "pub_date": "2026-12-02",
+      "title": "양자·AI 기술, ‘QX( 양자전환)’을 지역기업의 미래 성장동력으로",
+      "full_title": "양자·AI 기술, ‘QX( 양자전환)’을 지역기업의 미래 성장동력으로 - 국제신문",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNanJFSnBNRGdwdXBIbno2NXRsQWY5TU1HaEZOV29HLWJtUHNhQk00cVFlZm0taUNDaldjbVVXNWJPZ2ptbXl3QXRRUlQ2M0J2Q3BRQlZ1cnkwbjBmSnFwclphRkx6aTd1d2FkbmpadGMxR01Eb09WQjl3UnRxaTE0OGtwd2FpdEtIUVhxRXNR?oc=5",
+      "source": "국제신문",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "남부발전, 피지컬AI 활용 풍력설비 자율점검 기술 개발",
-      "full_title": "남부발전, 피지컬AI 활용 풍력설비 자율점검 기술 개발 - 기후에너지데이터뱅크",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sbkZ0dmpsVHhWemxYOV9tcXlDVG9Wd1NJeXlvTl9RRjF4OVVhMmFlaHlhVFJ4VlZWX3RYWXZWRHBUZkwxdDdWVkF1VDVxREJ5Vk9fdDFYUXZmVWxubWc?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "장윤정·경기의회, AI 기술 변화 제때 교원 연수에 반영해야",
-      "full_title": "장윤정·경기의회, AI 기술 변화 제때 교원 연수에 반영해야 - 오토투데이",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YY0VtbVVBNHptVXRCeFJ2bXZJM3h4dmRHYzdUN2oyZ29KS04tZUNDLU9BVlJ3VWdSdDV5LWVlMFpYNVBlUWduOUtQTW9IZHNQeFVxcm83aDRnVjF0V0NUQkx2dWl5ZlYzNjdBOXR0VQ?oc=5",
-      "source": "오토투데이",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "인텔리빅스, ‘K-DEX 2026’서 AI 기술 선보여",
-      "full_title": "인텔리빅스, ‘K-DEX 2026’서 AI 기술 선보여 - 데일리시큐",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4RDJRVGhpWkRFY0M5MWFrRU8xZzNuUkNfUUdudDItT3J6d0xacTRKSHRsSG43QUZPZTNmbmR2dzdJX2NHOUZIa29pWUI1RzNUSzYzTUdmSmdwWkFuakFXOHRUV1NMUFppZ2cyTA?oc=5",
-      "source": "데일리시큐",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "정부, 불법사이트 잡는 AI 기술개발... ‘디지털 지문’으로 변종 사이트 적발",
-      "full_title": "정부, 불법사이트 잡는 AI 기술개발... ‘디지털 지문’으로 변종 사이트 적발 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0VUdVhwRWQ1akNZdHcxUFExdEZpWE1TdmpBYnRCYUlQeXdsYTZtaWNuUFA4MTRQdll6Rm52c19tWWpqLTdmTkNZMVRFZWRfWHJCTm9KbFFuMzUzZ1FRNXlKRzRwSnhQcmhaaGEycFN0WG1icDNobWFDeWZ0OE40YlRSUVpRM1lIdWfSAZ4BQVVfeXFMUExUTXRka21qcEpzVE1vdWRNQk05U0Qxd2tLNTcweWd4MmVYRHZpWmlPcDVuZ2pxOEd0VnpJbzRfSE9xR1JMWnNaU2dscEVEamh0WUZmOUtJUUhULXlQcFA2aDR3OFZaR1NaYVJDQWJ1OHUzeGk3NS05QzFLOFlyaVg5WXVFS090MnBhdlh1Wnlsd1U3VGdQRV9GTnkyR2c?oc=5",
-      "source": "Chosunbiz",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "인천시교육청, 학교로 찾아가는 AI 체험 페스티벌 운영",
-      "full_title": "인천시교육청, 학교로 찾아가는 AI 체험 페스티벌 운영 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rUEhYaFZEa3d3U1h6N01SWWZMdEZOWFE5UTJDbVJrYWtMM3RXYjg1RHFVNGd1X2YwZXZ1dTFOaklUaGRlalFfMUFJaENzOFlvb3NjZEpRSHpRSDlqbTM3RTVoa1Y?oc=5",
-      "source": "매일일보",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "부산시, 제3회 부산국제 AI 영화제 개최…인공지능 영화 창작의 미래 조명",
-      "full_title": "부산시, 제3회 부산국제 AI 영화제 개최…인공지능 영화 창작의 미래 조명 - 뉴스21 통신",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9reWRkWjQtaElqVV9CUjJJR19lN3BzbmRPc2tNR2g5ZGNkNXU3dS1vbjZwcm9neXdnY3FxNm1uZGYxbmh3N1NzRXh6R095UEJ2S0hxbG1R?oc=5",
-      "source": "뉴스21 통신",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "UPA, 인공지능·정보통신기술 융합 인재 양성 속도",
-      "full_title": "UPA, 인공지능·정보통신기술 융합 인재 양성 속도 - CNB뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOSlRtYkhzQVQ3cXdXY3ZUVnFfWEFOV0xISVgxcmhySW1JLVVaQVUtY1VPb0lnbUt3WVllekU2N25wTWZxV05FZjZtVVZPTmxVOXpmcm9EbUMyZmFEUUhsQXQzZFVnOXo2Yzk0?oc=5",
-      "source": "CNB뉴스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "모두의 상상, AI 영화의 미래… 제3회 부산국제AI영화제 12월 3일 개막",
-      "full_title": "모두의 상상, AI 영화의 미래… 제3회 부산국제AI영화제 12월 3일 개막 - 파인뉴스 (청솔뉴스)",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqRkU0dDlRUXFMN1FDdFNrX2VGRWFLQnpfX3h2N3VDN2dNMm9QaXg0c0sxWHBpY1NnWmNKd3Jzc1FXOVpuRWxV?oc=5",
-      "source": "파인뉴스 (청솔뉴스)",
-      "pub_date": "2026-12-02",
+      "title": "퀄컴, 아태지역 AI 스타트업 글로벌 진출 지원…韓 5개사 참여",
+      "full_title": "퀄컴, 아태지역 AI 스타트업 글로벌 진출 지원…韓 5개사 참여 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SekM3MTJNWGt4YXVfSnZOT0FPckhIbG1PYjFLNDg2Zl9YUjM0eWhqaW5YN2E2RWxYNHM3VjMzY1VDWTBibmxrT19FU2dxSjljZU9QSC0yMG1odw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
@@ -132,251 +492,147 @@
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "롯데이노베이트, 얼굴인식 성능 시험서 정확도 100%…비전 AI에서 피지컬 AI로 사업 확대",
-      "full_title": "롯데이노베이트, 얼굴인식 성능 시험서 정확도 100%…비전 AI에서 피지컬 AI로 사업 확대 - 인공지능신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PWVlhQjJZaHc0VEVkN2plQUNCTmxWUWZOa21fRmtTa0REeXpRSlNJcm4zdUFwTG9xV1pRMV9hVXZ0b3A3VmVQbmZod3FCRUY4NFRRSXJYemlpeTl3czlXLU5GSTkxck0?oc=5",
-      "source": "인공지능신문",
-      "pub_date": "2026-12-02",
+      "title": "네이버 ‘AI 두뇌’·CJ대한통운 ‘피지컬 AI’ 맞손…1조 물류 투자 시너지 주목",
+      "full_title": "네이버 ‘AI 두뇌’·CJ대한통운 ‘피지컬 AI’ 맞손…1조 물류 투자 시너지 주목 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XQnp3eWNORUJFUHczbTNIMkd4bzJIdEh5NXdvbldDRFpGNWo2clZlTkhCbXYwdlJQTldNNEVIMjJUR2lXaDE4SkhSRml5Q3Z2NzM4ZDhubTVUZENIbUJab3BPY0VldWlZRG5zR1BnOW3SAXRBVV95cUxQRWhycVY5QXAtMERQSUthcGF0ZlNFYmtPLWd2TVU4b1YtX1FCNHJ1QkNCejlPWjdHUWJQeWUyUEtjdGpOQmVNWkRRWHJpcXUzMVI5dm5xVTB3OWsweEJzSVFhUDlHb19zVGZrbF9MaklSbDZBVw?oc=5",
+      "source": "IT조선",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "인터엑스 정하일 CTO, '제5회 대한민국 AI·SW 기술인 대상' 한국인공지능·소프트웨어산업협회장상 수상",
-      "full_title": "인터엑스 정하일 CTO, '제5회 대한민국 AI·SW 기술인 대상' 한국인공지능·소프트웨어산업협회장상 수상 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nOE9ub3VWaVVUS0Z3VDM1cnFTWW92dVRWaWlhWXl2b0o5VUxYMHYwWUxrRzAyZmlZN2JMd0VyTXIwM091cXZOdHhMeHlZQQ?oc=5",
-      "source": "전자신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "남부발전, 풍력타워 점검 로봇에 맡긴다…피지컬 AI 기술개발 착수",
-      "full_title": "남부발전, 풍력타워 점검 로봇에 맡긴다…피지컬 AI 기술개발 착수 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90S0ZSekl3MENaSUxTXzFCUzFSR3h5RnktODdHbms2SU10aDlkb0JraFpUMlR5Tzk5QmU4TWsyLXhoRWc3YXVCR2VNQWkwUQ?oc=5",
-      "source": "전자신문",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "국가AI전략위, 한국형 AI 브랜딩 시동…글로벌 의제 리딩한다",
-      "full_title": "국가AI전략위, 한국형 AI 브랜딩 시동…글로벌 의제 리딩한다 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FYS1Wc0plNEJfTV9uT0lxdnRhQVMtSjN6T3JjYnlSS3pxYmpkSEdvb3YzeVpHXy1OTUoxZUhTM3hzUDlnQ2hTQlpzOTVsdw?oc=5",
-      "source": "전자신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "‘AI 시대’ 교육업계, 위기·기회 공존…생존 방정식 복잡해진다",
-      "full_title": "‘AI 시대’ 교육업계, 위기·기회 공존…생존 방정식 복잡해진다 - 에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZUs2TlZ1R1BwbF9GYTVQeF9UQ0xSUjJqXzdFRG80NW5KT0tzMjc1dDI1WkJSZnlsUTI3bFJLVjQtamduV3pMWEJhTmxOTWVzWm51MUYxSmYtMW8?oc=5",
-      "source": "에너지경제신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "포천시, AI 기반 노인돌봄사업 성과보고회 개최…돌봄 안전망 강화",
-      "full_title": "포천시, AI 기반 노인돌봄사업 성과보고회 개최…돌봄 안전망 강화 - 뉴스21 통신",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ReHk3SHZSN25hREhjaGVIcC1pV0FBbVFhOW8xd1ZQeHMtSWZ5RVRiNlNWMlI5QnZjZHE0Q1Q1WWhuOWxRMk5WODBYUWRqTWdXcjZnRVRR?oc=5",
+      "title": "부산시, 제3회 부산국제 AI 영화제 개최…인공지능 영화 창작의 미래 조명",
+      "full_title": "부산시, 제3회 부산국제 AI 영화제 개최…인공지능 영화 창작의 미래 조명 - 뉴스21 통신",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9reWRkWjQtaElqVV9CUjJJR19lN3BzbmRPc2tNR2g5ZGNkNXU3dS1vbjZwcm9neXdnY3FxNm1uZGYxbmh3N1NzRXh6R095UEJ2S0hxbG1R?oc=5",
       "source": "뉴스21 통신",
       "pub_date": "2026-12-02",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "조달청, AI 제품 공공조달 진입 문턱 낮춘다…2027년 AI 전문 심사 분야 신설",
-      "full_title": "조달청, AI 제품 공공조달 진입 문턱 낮춘다…2027년 AI 전문 심사 분야 신설 - 인공지능신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tTXcwM0F0WVpiTWtVRUlTVlNWV1h6Y1g2R0MwUDF1VWVsd2lxSXl3S2k5RFFmS1ZBeXFySmthSnI4SkRtVFA1dHp6MGttalBtZ0dOUm1kRlROT0tqQVZqLWRCb3EweDg?oc=5",
-      "source": "인공지능신문",
-      "pub_date": "2026-12-01",
+      "title": "칠곡교육지원청 경북기계명장고, AI·로봇 시대를 이끌 미래 기술인재 양성",
+      "full_title": "칠곡교육지원청 경북기계명장고, AI·로봇 시대를 이끌 미래 기술인재 양성 - 다경뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Uc1pUOVk4MzlMNmYwMkdPbG1CeElkVzFUZmU2elJkY255Yk9kaTUtU3oydkdEbEZUT2RXYU9BY3dpUU9t?oc=5",
+      "source": "다경뉴스",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "한국원자력환경공단, 민간 AI 기술로 방폐물 운반 안전 강화",
-      "full_title": "한국원자력환경공단, 민간 AI 기술로 방폐물 운반 안전 강화 - 세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRUkdlSHhWbmZ5SkZQZ3hCcVRhOWpGc3Q0NHoyVGU0YVVqbjRPRllNVG5iaWlpeEpHbXE4WnMzeDZkUlBTV0Njb3A3OUVFbHU2U0dLN1JNR0zSAVRBVV95cUxPV3N6a3JaQVZSSnB2a05wSzJPejFfOU5QRnV3T1MzZ2lHSThXZzhJeVV0NlA5d045MzBVd2JGVW11VlVzM051eFB0S0JPLUlnTHMxY0g?oc=5",
+      "title": "[아주경제 오늘의 뉴스 종합] AI 커닝 세무냥이, 구속 면했다… 비트코인 6만달러선 붕괴",
+      "full_title": "[아주경제 오늘의 뉴스 종합] AI 커닝 세무냥이, 구속 면했다… 비트코인 6만달러선 붕괴 - 아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNSlBoS0FDenBqb2tsY3k3Yzc0Y3Zub29uZ2pYcTlkZzJ1TEk2bnVCTDllQl9YX05TVVVGT3dMMjl5aVhUSzJ4aDNkWkVWTzdHYVExN1JTaEIyZ9IBWEFVX3lxTFBVQVk0TGF3UTk0YTlQbUJhZVVHQnpXYTRPRWdHNVVRcWNRV0JCak5hV3FHN3B0UEZDY0xyS1NoY1lLX2FRUGRhNHNrUFhZODRJaU0tMjhDLXI?oc=5",
+      "source": "아주경제",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "한국수자원공사, 'AI 갈등관리 시스템' 구축…공공갈등 해결",
+      "full_title": "한국수자원공사, 'AI 갈등관리 시스템' 구축…공공갈등 해결 - 컨슈머타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsci1hMVhyd1lmOXRoV0dQQTRISWJ0cXNxeEhlMDdnQWFydG5WN0x1akJpa0gyTzZ5ZVlmTlFDelQ3MU9mbnI3UUZ2RDV5R290Wm9kWlRsXzZZc1JGQk5YYTJjYW5rcklLUXc?oc=5",
+      "source": "컨슈머타임스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "중부발전, AI 기반 경영혁신 앞장…디지털AI경영대상 수상",
+      "full_title": "중부발전, AI 기반 경영혁신 앞장…디지털AI경영대상 수상 - 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sX2VpS1hiWmVKOUJhOFQ0ZjBHTFVldzVIZ054TU5pM1FBdTNNZDhaUFpUZlB5WGVjRDNMTUVyVmZzQXZzVndHVnBhS3JVbElMV3dqWHF1UGRXY2dpZjRibTBXMEtMM01JZEs00gFUQVVfeXFMUDlGYUtLT1FCTF93ZG5GdF9DUmV0ZTNoalo0ckkyYWxNSjNhRXkxNVI4Q2lTRXc0ckFIei1SVDlJaGJlQWxaS0ViZmhTWnhxMTVJZzRK?oc=5",
       "source": "세계일보",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "대구도시개발공사, 드론·AI 결합 건설현장 안전점검 모델 자체 개발",
+      "full_title": "대구도시개발공사, 드론·AI 결합 건설현장 안전점검 모델 자체 개발 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdS11Y250OTBuWnd5enRzY21OS2lsVXhMbnVXci1sOW1mVmdMZWczc0VvbFk4OXZ4NTdLODA4c2lXR2lPd0YxemItTDRBWVlHdXpsWi0zUG1tQQ?oc=5",
+      "source": "경북매일",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "한컴, 전사 업무 AI 에이전트 중심 재설계 공로 '디지털AI경영혁신대상' 국무총리상 수상",
+      "full_title": "한컴, 전사 업무 AI 에이전트 중심 재설계 공로 '디지털AI경영혁신대상' 국무총리상 수상 - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZcjlUOS1yZTFEVkU0dWkwLUJTWGowdTM3cnpUZkhlb3BlM3p0SlRyYjNQRVQ0TjJ2dXFYUlVvQnBaUmdta3MtZ0ZtWlF1aVJXR2hlQTYzaXdadzZZeEF3TmZ0Q3p4TlhBdUQzeWFfVlBTVHpkOGc?oc=5",
+      "source": "인포스탁데일리",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "설계 역량 내재화 나선 SK에코플랜트…AI 기술로 EPC 강화 모색",
+      "full_title": "설계 역량 내재화 나선 SK에코플랜트…AI 기술로 EPC 강화 모색 - 투데이신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jQmZHVGw0SUMtcVhGcG1nclA3eDhCeU5oTTg4UWVTcTRHOVZMQndHTFp0cDZQT1BlVjdUZXE1RXc2WWswZi1xQ19PSXRmS1BQaTNUcXRWRmNQaHNuTGZjMl9VamthRWhPRTU40gFvQVVfeXFMUFVTZ0NqV2k3cHpmRkJDRHpJMUx6NXJxb19MLUNfUzF6VUQtaXpzTXMtckRIT3dMTHRBbVppTHprNmxmOHMyNVVVemkxSXJlSVRvQkhkcjlzVmJsb0JjcjVHZV96UkN3ekVOQk9KdzdZ?oc=5",
+      "source": "투데이신문",
       "pub_date": "2026-12-02",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "AI 기술 제품, 공공조달 진입 쉬워진다",
-      "full_title": "AI 기술 제품, 공공조달 진입 쉬워진다 - 정보통신신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UbkdwZ2hEYjctQ0V1NG5YQnVMZnBtZExuMEluRlJZNUl1ZUw1NkZNazdxNVF4cEtPV1Z4ZTBMTHhxaUZxUV92WmRaT3Ffd01CenpIY0Q4d0Z1TFA2ODh3T1pBTUY5aVlr0gFsQVVfeXFMTjBvZjFpNnh6YmRuWVhhYnhzN0NzTjRRMGkzdHVTdWRqMHVkR2Z5YWVuVXpjUHJqOHhNeUtSS1UwREtCYlhKd2pPM3NMc2NJUFBkYXNHRllNcjJ4M1R1VEVvc1F1YlBnQ2dFSG9Z?oc=5",
-      "source": "정보통신신문",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "교육부, 인공지능 시대, 인재를 다시 그리다. 2026 국제 인공지능 인재양성 및 교육 토론회 개최",
-      "full_title": "교육부, 인공지능 시대, 인재를 다시 그리다. 2026 국제 인공지능 인재양성 및 교육 토론회 개최 - 뉴스체인지",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50VWFnM0M3WV9kUWpQWmxDdnV2ckVWaHFFb3RYWjl5S0Jfa1pRTUdUcERhdTNGRzJpaEp0MTh4YzhBanZ4T0NjVmc5Zw?oc=5",
-      "source": "뉴스체인지",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "용인시, AI 활용 행정혁신으로 '지방자치콘텐츠대상' 수상",
-      "full_title": "용인시, AI 활용 행정혁신으로 '지방자치콘텐츠대상' 수상 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GM0dSWDgwa2ZGSTNHdVg0dElkaTJDd1hfUXhvZEZoRkpMV0N3THp2Q2w1cVNWSHoyTk5CT0pyemh0bDFFVjlzeG9EdWNDd1RFVWc?oc=5",
-      "source": "매일경제 마켓",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "배경훈 \"모두의 AI, 전국민에 무료로…정부 사이버대책 곧 발표\"(종합)",
-      "full_title": "배경훈 \"모두의 AI, 전국민에 무료로…정부 사이버대책 곧 발표\"(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJYmRKNE9Ld2htQ3dYaXVXQ1FTdlNSS04wSjZEMlB6OTNVVkJrMU9xV1RpWjAxV3JFeVRlcmNmeFdRblNpWXMxQ2l5NDFxZGJYNUpBNlJNQ2pjMWPSAWBBVV95cUxOSVVyRVk0dTNOeHhISHlaNTRzcGFZdHNEYjF6SC0tcDVxT29zSl91NHlZODlUUU1NTG5VdWRkZXFZSVJDSzZwRzgtcFV4NFlTUWgxXzJxMUtneXNEUGpuaEQ?oc=5",
-      "source": "연합뉴스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "ETRI, KOSA와 피지컬 AI 표준화·공동연구 협력",
-      "full_title": "ETRI, KOSA와 피지컬 AI 표준화·공동연구 협력 - 충청뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XRllRTWswckc3VW9WajhTM1FsQkFfY1h2MTgycmdONFpMZmtGaEZsMzZSLW1MVUM0RlBPNV9URXVMSkxORDFZbi1XMlp3VHRGNFRHd2F3d3lPUm1TclRIWlRCejNKa2ZkNEc4?oc=5",
-      "source": "충청뉴스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "KTC, AI 신뢰성 검증으로 글로벌 시장 공략",
-      "full_title": "KTC, AI 신뢰성 검증으로 글로벌 시장 공략 - 경기신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mdGhkRGxJcDduTXlxdkZ1QlQyVTcxMjhKenc2UnJjVlBacHJMSDdCVFY2SkstXzdWa2NlbUJMNHk0eXppRlBET0I5NWJuaFJMZnIwWmZlYXVvTEFKUThFWTJn?oc=5",
-      "source": "경기신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "[소프트웨이브 2026] 피지컬 AI부터 '모두의 AI'까지…지능형 미래 한눈에",
-      "full_title": "[소프트웨이브 2026] 피지컬 AI부터 '모두의 AI'까지…지능형 미래 한눈에 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01RWNsbGZxZUo3LVRSdnJ4V3FmcHg1M1R2ZHNnMG1QVk5TMEJuYkM0bXZlMDFmQm1TZVJCZExPODJsSHQ4SWkxekthR1JYQQ?oc=5",
-      "source": "전자신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "제주도, 바이오기업 현장 애로 청취...AI 기술접목 기업 지원",
-      "full_title": "제주도, 바이오기업 현장 애로 청취...AI 기술접목 기업 지원 - 헤드라인제주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42ZTdkWTJWMWhpWDY3Nk5zbHZ1R0hPXzZpRENNalhCdEIxd1ZGcDgxRzlaUjlNMnBkZmRYekFaRlU4bzYwTXlQaTV2RnprQWlhNGZablNoR2toNTRnODlVNjJRMFZXR0JZeHNiX1FsQnVFa2c?oc=5",
-      "source": "헤드라인제주",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "배경훈 \"모두의 AI, 전국민에 무료로…오는 15일 출시\"",
-      "full_title": "배경훈 \"모두의 AI, 전국민에 무료로…오는 15일 출시\" - 금융소비자뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucVB0UERITF9jR05WRlgxQldOOUxubFlNQzVqX1o1UEx5YmRqVmduaGdCQ0NxckdncDQ4VDNEZnI4SWt6R0VPdHFKdktSa05PTjZXZjJMTnRXUmhEczBKUnR4bnVJUkV5c3c?oc=5",
-      "source": "금융소비자뉴스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "[기고/김주회의 기술주권 ①] 대한민국 AI 반도체의 새로운 도전, 소울메이트",
-      "full_title": "[기고/김주회의 기술주권 ①] 대한민국 AI 반도체의 새로운 도전, 소울메이트 - 특허뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrSWxWa1hVeGE3b3NYdXdTc3lnMWlaRmZINUZXMGhRLTE1eHRYYWNwREEyTGYxZXdmWm9FVnhGTENWVWpLVW5jbw?oc=5",
-      "source": "특허뉴스",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "SKT, AI 활용 독립운동가 기억 캠페인으로 대한민국광고대상 대상 수상",
-      "full_title": "SKT, AI 활용 독립운동가 기억 캠페인으로 대한민국광고대상 대상 수상 - 이코리아",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oMXFzNTlGWEo3UV85UFlkUmxuclpxV3N0amNRMng1dURfT3IzTTZjT19hZGF4WFY2UXAzMlQwR1NBdHNpTWV6ODZDVVZpLWpnN2xlYVhqd2RNclBxVTduNkR5bU1EWlZDOUM4dUpxMA?oc=5",
-      "source": "이코리아",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "롯데컬처웍스 AI 영화 제작체계 구축 채비, 김종열 '친정' CJ와 기술 경쟁 점화",
-      "full_title": "롯데컬처웍스 AI 영화 제작체계 구축 채비, 김종열 '친정' CJ와 기술 경쟁 점화 - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sSDRjTjFORXk3YURzQklSbXF5RE01eW50c1BxZV9BOFFUYmZlY0JPR2plYTcwdW9VNkFTT0tZN2NhUFhhSzI2UXEzY2NfR1o4dGxNTHJ4dElrV0pBdUJ5eHVaLTlPZGZKQXAwN21LSE9NRTQ?oc=5",
-      "source": "비즈니스포스트",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "영남이공대, AI 융합 사이버보안 프로젝트 6건 공개",
-      "full_title": "영남이공대, AI 융합 사이버보안 프로젝트 6건 공개 - 경북신문",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YbnVqU1dxaXdTZ0hmN3M1ZVd5bXRiLUROODJzR2NRMXdxbUhHRjNUUzE1TTJZcGhqdHgyYml0N1AxMk8xcDlGTVpjdjFCaVJoWXVWZHROc1Y?oc=5",
-      "source": "경북신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "NIA, 이지영 특임교수 초청 특강…AI 시대 인간의 역할 논의",
-      "full_title": "NIA, 이지영 특임교수 초청 특강…AI 시대 인간의 역할 논의 - 테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xS1J0NjBDMWxWTVhqT3lXZG5NcXd2Vjl4MlpCc1NsYkFsbTh3T24xZXJRdTNsM1lnV3h4dkxsMFh4dHIzMFJCTVBuOWEyMlBFSjVDaGdVLWRiVzRoTVBMQnltMXBCS1hH?oc=5",
-      "source": "테크월드",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "\"한국이 피지컬 AI 시장 주인공\"…국내 기업들, 글로벌 시장 선점 나선다",
-      "full_title": "\"한국이 피지컬 AI 시장 주인공\"…국내 기업들, 글로벌 시장 선점 나선다 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9udDU4dkU4WmtqREhwRnJoYnltWXg0X05oTjNLNkw2cVRGOFZrLWZfWEI4V2pGbnJ3N1h3RnBJSDlveVl0TXRvX0tKdmJXTHR2YkVoZ21n?oc=5",
-      "source": "지디넷코리아",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "새로운 보안 모니터링 시스템: AI가 의심스러운 계정을 탐지하는 데 도움을 줍니다.",
-      "full_title": "새로운 보안 모니터링 시스템: AI가 의심스러운 계정을 탐지하는 데 도움을 줍니다. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUhmX1VjLWV2cjEwVXcwNEkxSzJYa1MyNjZBZDcxZjZkQmRnR2pwSnVUZDRQVmhfc0p2TUNKTkxIZk1hNS1KZ3ZLTFFjV3Zrbk1uOWcxYXNpYms1T2l5dlI0UmUydHpOVHl0bWsyTmFVa2gxYzJNSGRnZGNXczI3b2VSWFVRT3llSmZTX0h4YU90T29vOVFVOUY1RTJTLUk?oc=5",
+      "title": "인공지능 시대의 에너지 전환",
+      "full_title": "인공지능 시대의 에너지 전환 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SUJQdktlZzFlTy1tOEkxRExGa3BvYzFEM3VSR29SVW5HY2pHQnhOV3hEYVRDU19hUEx3M0VHMWRvUEJOYnFKNFMxNGFEOEhqTmVKVktBWjZ2cGxCdWNHWTU2QXI4VW9ROWNsbEJxbWtXZ0lYbWc?oc=5",
       "source": "Vietnam.vn",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "대구도시개발공사, 드론·AI 기반 안전점검 기술 개발",
+      "full_title": "대구도시개발공사, 드론·AI 기반 안전점검 기술 개발 - 전국매일신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVFhfcUNqQWoxSjFkd3cybGh2Wk5oVWZ1aW9ZYWU4d0hnVlpkMTE4VnV4cGl6bklEckxPeTZOUG1Qc0U3dmdiQVVyVjU3Q1FEOExDSXFrb010c3dNczY0U2JXOFhFYUFuZXlNb3hR?oc=5",
+      "source": "전국매일신문",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "대구대 학생팀, 전국 AI 경진대회서 한국산업기술진흥원장상",
+      "full_title": "대구대 학생팀, 전국 AI 경진대회서 한국산업기술진흥원장상 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pRUwwUnczMERmZWlISm1oSFRzeVo1dDIwenJzaGFyYkM5aldhWEctVHc2eEc5U0hTQ1B0eklXT0g1SXQzZjg2NWZVT1drWWF5Y3JoSnpUa2tWZw?oc=5",
+      "source": "경북매일",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "[AI금융혁신]NH농협은행, AI 혁신 성과 발굴…‘여신사고 제로’ 대상",
+      "full_title": "[AI금융혁신]NH농협은행, AI 혁신 성과 발굴…‘여신사고 제로’ 대상 - 전국뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IVU5jaFNacDdaY3RpTVlBSV9FVExleFlnazg2QzdVM2VhOTZsMzBzRUVVblpGdTBIaTRBZjUxWFpUMWxkOHJvMDFFaFg1aG14V1RCTFBBd2dmdFRyQzhKbXd2dHZNMWtGVFFNUjBkSGM?oc=5",
+      "source": "전국뉴스",
+      "pub_date": "2026-12-03",
+      "keyword": "인공지능 AI 기술"
+    },
+    {
+      "title": "2027년 CMO의 최우선 과제는 AI… 브랜드 차별화와 기업 성장도 중요",
+      "full_title": "2027년 CMO의 최우선 과제는 AI… 브랜드 차별화와 기업 성장도 중요 - 매드타임스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbnE2TjFIUUVOS1lwM1RYUkxVd242N0pFX1NhSHpDVS1UdElHbVVWZEMzYzg5OVktdmJPVnlPcUdJakF4a21GYVM3V2hZWlJJVmg0TUtHQ0ZidGZFRHYtWkVfMG83dHhfem9CNA?oc=5",
+      "source": "매드타임스",
       "pub_date": "2026-12-02",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "과학기술정보통신부, \"대한민국 최고의 인공지능 보안인재를 가린다\" 2026 인공지능 해킹방어대회(ACDC) 시상식 개최",
-      "full_title": "과학기술정보통신부, \"대한민국 최고의 인공지능 보안인재를 가린다\" 2026 인공지능 해킹방어대회(ACDC) 시상식 개최 - 코리아방송",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PNE5COWtsN1FzTkk3SGpWZ0xWSEJSVGZFbGJyNGQ3MDdfakxkcUJPbTZzOEh2QmQzck1rWHBCVHFhRG5GUkxJUXNESk5FYzh3REVJaGY1YjhvVF9uNU4zdzEyb0FFTnc?oc=5",
-      "source": "코리아방송",
+      "title": "배경훈 \"일반인도 AI로 해킹하는 세상…보안기업, AI 적극 써야\"",
+      "full_title": "배경훈 \"일반인도 AI로 해킹하는 세상…보안기업, AI 적극 써야\" - 연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwa3hCT2xQZVR5M1ZNazFnZTd4S2ZVcUVRXzh2MV9TbHpPZXhFb3M3Uk1ERTF3WnprREpKVGZYaWEycmpLQ3diOUJCZXVOS1pZVjZMSkpWRlBmMTJSS3Rxc1lTTTJiZnQwMnEzSFgtOGJLamZG?oc=5",
+      "source": "연합뉴스 한민족센터",
       "pub_date": "2026-12-02",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "안양시, AI 활용 업무 처리시간 단축…지방자치콘텐츠대상 2년 연속 수상",
-      "full_title": "안양시, AI 활용 업무 처리시간 단축…지방자치콘텐츠대상 2년 연속 수상 - 한스경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxbGxBRGk2Z0RlOTZkeUM3ZW1GSHRVeU5fMjBJU2dwTzJPVDBhRkdZVWx5SG9OclpmdmhqanN4Q2hNNU5ZOEx3RjdPZlNTQlNKc0g3akpzYWpDeVQtUVVtZENhdmJDZ0Vkb3N6bNIBb0FVX3lxTE1ueVA3SVhRTTJkemlGUTFUV0xJSG4xSUxrUVJVeWRmb3NVdHB4Q3dvOU5YSkVYYnZJU050MlpGdXBqX05jUVlPamJjbWdvOUVKUEVxOUVNTjZzLS05bm5KVWs5aXlkbVNJeUJpNHFyQQ?oc=5",
-      "source": "한스경제",
-      "pub_date": "2026-12-02",
+      "title": "의정부시, AX·PoC 지원사업 성과공유회 개최…첨단산업 기업 성장 지원",
+      "full_title": "의정부시, AX·PoC 지원사업 성과공유회 개최…첨단산업 기업 성장 지원 - 뉴스21 통신",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nUUpNVnZLV3g3bnFQLWpCTVJfSmdyRkwtZWR2ZWp2c0NPUndOd2RZS25WSXJ5ZGd0RndTRURJSk1zS0JBUXF4SjhNTTM5eExDa3ZuMEhn?oc=5",
+      "source": "뉴스21 통신",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "기보, 부산 데이터 위크서 AI 기술분석 서비스 공개",
-      "full_title": "기보, 부산 데이터 위크서 AI 기술분석 서비스 공개 - 핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cWQySXIwY21EcDhSZ2J4dWp4R3BSWEJLYU54WWZabC1Fb1M5QjM3Z0x4ZFpnc3BhZUxLWm4xMVdKRjEtZkZiZFdNdUFONmZqaFhUdmZ5VThCajB1R204LW5CTVhLNXctRUhZM1hNcWZ5N1XSAXdBVV95cUxOczBMM1NMMmc4bUNrakZteXo3aU82blA2aUdRdVM2RWF1RHZTd240aUNLTkVnZFk5VVJnQnpxaWV2U0dsYW9jbnRzS25Fbnk2b0FNWERYX0k0OGU5RkxOSWRGdmhzcU9rd21fdnZwb3U5U3NmWDFFMA?oc=5",
-      "source": "핀포인트뉴스",
-      "pub_date": "2026-12-02",
+      "title": "“AI와 함께 넓히는 스포츠 과학”… 박성제 중앙대 체육대학장, 한국사회체육학회 수장 취임",
+      "full_title": "“AI와 함께 넓히는 스포츠 과학”… 박성제 중앙대 체육대학장, 한국사회체육학회 수장 취임 - 스마트경제",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DYVdBemNfX09QbWdUeUdabHNSdmlBVjgzaDg4Ykdna0FNaDhMdGhwQzFpU1Y4dlNiM1N5d2VmLXpNZGhFcnVoX3NWcWVuR2ZNeXVkeFd4WkplbDM1OUx4U3RkYVNvX3NSaWxnZzdOdw?oc=5",
+      "source": "스마트경제",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "샘 알트먼 \"2027년 AI 르네상스 온다…지금과 다른 세상 열릴 것\"",
-      "full_title": "샘 알트먼 \"2027년 AI 르네상스 온다…지금과 다른 세상 열릴 것\" - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QSlJ6LVZyVWszcUlZNXVZVGxJUEZROWp6aWFCY3lVTE9aTC1lb2tTaHRfelcyVGUxamhLYjZKZFhOTWNrZ1lXTmxoOUlTVkRKczZobHFn?oc=5",
-      "source": "지디넷코리아",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "김대중재단, AI 영상의 정치적 이용에 유감 표명… “대통령 정신 왜곡·이용 안 돼”",
-      "full_title": "김대중재단, AI 영상의 정치적 이용에 유감 표명… “대통령 정신 왜곡·이용 안 돼” - 뉴스비전e",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMUmQzd21ZOVhqeUNFYVF3dlRLNnZnYXJUNW40bDhEb1V1MUIwY1AxUzc2S05vTmxKV0IzWV9oWlAxckJRZklmSkhxYmY3dmpSQzVLWDdZY2lUbTdXWTNTQmNZVGlsUQ?oc=5",
-      "source": "뉴스비전e",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "대구가톨릭대의료원, 빅데이터AI센터장에 설기호 교수",
-      "full_title": "대구가톨릭대의료원, 빅데이터AI센터장에 설기호 교수 - 의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JME5VdkVzSmYwemI2SzU0QnFHdm52N0JFdVZZNHJiWnlxUlBrTUdVRTRxNVFIQzRKX2huWG5TUjByT3FVV3JZVnRuUElHaERFQzlqaEhmaG9aVlcwRlRiTTRMQlc1WXFRbVE?oc=5",
-      "source": "의학신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "원자력환경공단, 민간 AI 기술 활용해 방사성폐기물 운반 안전 강화",
-      "full_title": "원자력환경공단, 민간 AI 기술 활용해 방사성폐기물 운반 안전 강화 - 아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4Sjh6XzNaMXRUdFhNdnROZ2k1blJNNXZjZHNabmV3bDJaR2tTZy1yRUZZMVlOOFhXX09RMEFKbFYxX1Fka2I2b3RTWm96VTEzVzI5dk5JRmdraDVEQ0pOWThxZnROQ2pMRm05aWdn?oc=5",
-      "source": "아시아투데이",
-      "pub_date": "2026-12-02",
+      "title": "AI 주도한 오픈AI·구글의 경고…암호체계 서둘러 바꿔야",
+      "full_title": "AI 주도한 오픈AI·구글의 경고…암호체계 서둘러 바꿔야 - 아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81enFVdlN3MkFkODgtajFUUG9yN3lEVTVob0Q1TFpzSFhzTGVjZTlWLVpaMUxhTzB6OHRETXZWRzlxMFZhU2tBdHZON0NnaXlVN012VkUxempCd9IBWEFVX3lxTFB4YXFvNDJNLWVhUS04dnBsSDczN2FacWdwMTFFcjJnTkxDVEVEcUp6OFVIelYwNWdMYUZJS1NSMmNQU3VkeTZ5QjNnTUpRQUNjX3EwVURqZV8?oc=5",
+      "source": "아주경제",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
@@ -388,356 +644,60 @@
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "기계연, AI 채혈 로봇 핵심기술 개발",
-      "full_title": "기계연, AI 채혈 로봇 핵심기술 개발 - 충청뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92cFFlVWQweThqM1pyY2F1Zks1T0tPUXNhdl8waThrR1BYX3VGYUxUeF9FLWxBRlVDak84cU9EUlJ1akxPem9wSVZGaVpuZndPTzk3blNEaHJIRERvR3RGemtzYlJJRjZucWFoZg?oc=5",
-      "source": "충청뉴스",
-      "pub_date": "2026-12-02",
+      "title": "AI 대출심사 '블랙박스' 푼다···PFCT, 특허 5건 등록",
+      "full_title": "AI 대출심사 '블랙박스' 푼다···PFCT, 특허 5건 등록 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pY0lPWGJ2VW9fYTk1b0RwZ0lScE5rNVlwU05DemJNbVE4TjFCQVZCdEtMZTFOZTBnVElkWlZWalZIanhQNnJxeDdMQjNVUWRpREJEbHc2bWdvUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "제주대 학부생, 위성영상 AI 연구로 학술대회서 두각",
-      "full_title": "제주대 학부생, 위성영상 AI 연구로 학술대회서 두각 - 뉴스제주",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92dmhDQW5wOVg0M2VtS3JLaHl1WFlPNGxtZDMxUHZIcUNhV0doY0JUS3RoVksySU05MTZnbHdoQnRFMGlJWGx4dnlPc0ZyNy1QNm9JdEtKc2k1ZWNnWWloM0hjUTdJTTNUVzd3?oc=5",
-      "source": "뉴스제주",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "용인특례시, 인공지능 활용 행정혁신 ‘2026 지방자치콘텐츠대상’ 대상 수상",
-      "full_title": "용인특례시, 인공지능 활용 행정혁신 ‘2026 지방자치콘텐츠대상’ 대상 수상 - 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvQnhiNE1QQUxHSDZmNEc1ZzF2TW5oSklPRHZVajJMdHBMUEhxanByTnpSdXI1WkNNR0l4ZG5fdjU4bG01dWtDT3p5dw?oc=5",
-      "source": "아이뉴스24",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "부처별 AI 대외협력 한데 모은다…‘글로벌 AI 협력 TF’ 출범",
-      "full_title": "부처별 AI 대외협력 한데 모은다…‘글로벌 AI 협력 TF’ 출범 - 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jWVBlSXNrc09rNzN0ZkZTdE9jc0E0T19FeEdjNUUxc19ndVl6ZVpvdkl6RkExc3hkZTZUTTVKWlRBUnpYRDd1NHhVZ1BvSEwzOUtkOFhCZ0ZBdw?oc=5",
-      "source": "브릿지경제",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "샘 올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
-      "full_title": "샘 올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용 - 연합뉴스 한민족센터",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BcnlHcDZtdUhsTHBjWFYxNGhwTGFOS3F2d2tpX2VkMHVvQ1VPTS1kUmRpdV8taU5XdTJEaFVOV3FONDZCSU9SYmd0amNNUTVvNDdVLWxKNUx3bnpTbGRoM1VxNElMU3VoanpLNTBxd0VjaEFF?oc=5",
-      "source": "연합뉴스 한민족센터",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "KOSA·ETRI, 피지컬 AI 포함 AI 기술 표준화 협력",
-      "full_title": "KOSA·ETRI, 피지컬 AI 포함 AI 기술 표준화 협력 - 디지털투데이",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sY0Y2OHFueXJfd3BSbVNnUExwRUJNcEpnR0RQN19iVkFfemlkZnZYZVYzQU9PRndfR0dJSnNqQjZqNVotSG9PTXB4V2tzYjBGY2xVT3JEdWVkdVFiTm5mX0tEZU5kSzJzUWRwYW0xRk9ZNEE?oc=5",
-      "source": "디지털투데이",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "인공지능이 폭발적으로 성장하고 있는데도 왜 많은 베트남 기업들은 여전히 ​​인공지능 도입을 주저하는 걸까요?",
-      "full_title": "인공지능이 폭발적으로 성장하고 있는데도 왜 많은 베트남 기업들은 여전히 ​​인공지능 도입을 주저하는 걸까요? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQnZtNUVrYjlFMjhJeWxPaUdNdy14M0xwekI0LVFwbW1uUkNjb01TYnZQSGlOR2Fib3VHcHU2V295dG5vV3NpblFzLWttUTNaWUU1M0UtLXkyRkxneHExcjB3UnE0N2syUEpiUGEyMnhULTlmRDE1YWJWcER1elFsajdrZkJTN0JjWTV2VTc0U2steDdZUXNWWFp2SQ?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "방미통위, AI 활용 방송콘텐츠 해외 진출 지원…싱가포르서 투자 유치",
-      "full_title": "방미통위, AI 활용 방송콘텐츠 해외 진출 지원…싱가포르서 투자 유치 - MTN 머니투데이방송",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42QWNDYTB1ajFSOWhpQm5iZi13Wl9pdEZMSlYzQlNSREZ3QXI3QzZhb3NrTUVhS2Y5cE5obzEtdThseDlzdGFJNXF3ZndsWWlnQ0w5UnFjWW4yMTZYVm4w?oc=5",
-      "source": "MTN 머니투데이방송",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "제주 AI데이터센터 조성, 도민·전문가와 방향 모색",
-      "full_title": "제주 AI데이터센터 조성, 도민·전문가와 방향 모색 - 한국소통투데이",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5TWRxOFVkR1dUeVIyN3JmODBMLTNaWmdTTGkyYjlUYWkzdk94U3NJd0FEZXVVOWdwLU1TQUMxaHV1V0k3Mm5YMmhmUmIwWUpRelNRdHpjZHpjRGs?oc=5",
-      "source": "한국소통투데이",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "경북 제조업·농업에 AI 입힌다…경북미래예측포럼서 도민 일상까지 인공지능 혁신 모색",
-      "full_title": "경북 제조업·농업에 AI 입힌다…경북미래예측포럼서 도민 일상까지 인공지능 혁신 모색 - www.hidomin.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xOTNidDRUMHdYSGxJLVk0YjFKQ3BkQk52c0tta0JTRXl0bEQyU0JKOXVaeGZWWXNXd0VJUHlseElkLTIybFhZM1Nub1ZMYTEtVTJqSFF3N0I4RU5NZnBKSF9tQzFrQlhlWGc?oc=5",
-      "source": "www.hidomin.com",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "중국에서는 에너지 기술이 인공지능(AI) 물결의 최전선에 있습니다.",
-      "full_title": "중국에서는 에너지 기술이 인공지능(AI) 물결의 최전선에 있습니다. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3NoRnZBZWFWUGkzMXg5c2xyME1oblYwZTdjSlh5ZXh4WXcyMDRBS1UzcUpmUDRCOFA3QURlREozUTdidzNqMmZlZmthVWwxTU9kQk9sRU5pTDh0cUNNY2RsWHJzNTFZQTZmcE5heVowZko5UHY0cXJQYjB2U3IzYjlXMjk5MWRi?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "방사성폐기물 운반에 AI 접목...기상변화 선제 대응",
-      "full_title": "방사성폐기물 운반에 AI 접목...기상변화 선제 대응 - 에너지신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VTEJOUGgzcW1ySFhDdVdKSkc1dl9MaTJOVUpEaFFTOXUyTGxOMXFvdXlxTXA4TTVtd3EtTXhmb01QSHh0eFByLWFKQzJtbFE3VUFTYll0ODI4WkN4a2dsYkhDdlNhWUoyVzR0bVY5QXREQQ?oc=5",
-      "source": "에너지신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "노인요양 자격증 딴 IT전문가 \"AI로 한일 돌봄시장 공략\"",
-      "full_title": "노인요양 자격증 딴 IT전문가 \"AI로 한일 돌봄시장 공략\" - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hV19ndFBhdGM4M1gwNFh6OUxmbXRwRjlmT1ZsTEFOemlNaTQtMkZqVTRKQ3N1VmtDQnJZTWdZXzBWN3dsTncyRFJ6ZlliYkNnU29lSHZzYzFNZw?oc=5",
-      "source": "한국경제",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "배경훈 부총리 “AI 해킹 위협 확대...방어체계 고도화·보안 인재 육성 시급”",
-      "full_title": "배경훈 부총리 “AI 해킹 위협 확대...방어체계 고도화·보안 인재 육성 시급” - M이코노미뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKcUhCaDVNV1doVjktakVnZERqNXRHQW50Y1BEc1lRYVQxS0laS3Fna1NQNklJWGNZaXFNd3RTQ01SSFhmS1VOX1V5bjM4dVoxbnplQmQwWHIyY3drUllpSXlvcnQ1NVU?oc=5",
-      "source": "M이코노미뉴스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "인천시교육청, 초·중·고·특수학교 18곳서 찾아가는 AI 체험 페스티벌 운영",
-      "full_title": "인천시교육청, 초·중·고·특수학교 18곳서 찾아가는 AI 체험 페스티벌 운영 - 오늘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xdVJvY3VtN1ZoR0lxS0lMb1VaNi1pR0VJNFNRU2Nkd0YzemRRdk1fQldHM0JFTUFYRzl1Tmd5dWtLUjVi?oc=5",
-      "source": "오늘뉴스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "AI 물결에 직면한 베트남 기업들: 55.9%는 아직 AI를 도입할 의향이 없다.",
-      "full_title": "AI 물결에 직면한 베트남 기업들: 55.9%는 아직 AI를 도입할 의향이 없다. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTN1Z2hJWjZFUDZRV1RIWFotcllQWVlZNm5tclV5Um9lejlPaUVpWmpQbW5jbm5qdFdaWXFzYXJGMzJGTWtxYXkwMGVhN041c1JKaC1IZmZpWVJtOFhBM0Z2WGZoNGYtMmNhb0dZOHJKNEN5SjFHc00xUmtDUC1oR0NRbXFEeGFJV3BqSU9meFNjb2JC?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "배경훈 부총리 \"AI 해킹 위협 커질 것···보안 투자·인재 육성 확대\"",
-      "full_title": "배경훈 부총리 \"AI 해킹 위협 커질 것···보안 투자·인재 육성 확대\" - 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TaXVKdV9UYnpRZ0pHZlVRel9EeUl6ZjNaSFhfXzJiSlpmbXFKUkpKd2JXUjd0WC1UUGp3OW4zRFMwREYycVEtRXZKb2gwdDJaN2tHdldmc182ZjRrX1FTbkhKcDl5VjVOSFE?oc=5",
-      "source": "서울파이낸스",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "퀄컴 AI 반도체, 한국 농기계에 탑재…TYM과 자율주행 트랙터 개발",
-      "full_title": "퀄컴 AI 반도체, 한국 농기계에 탑재…TYM과 자율주행 트랙터 개발 - 월요신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95NnNVTDhIOEF5anR3aDU4NnNtbXlmVkV1dEVob0Z6eWkxUDkzN29vbENoR1UtUVFOa0RtVHVxbEd2alVHYkRxT2ZMV3FucXVhcjBIZGpQYUFLY0JubHZJU3lhRy04M2dQMkE?oc=5",
-      "source": "월요신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "오는 15일부터 전 국민 무료 AI 쓴다…정부 ‘모두의 AI’ 예정대로 개시",
-      "full_title": "오는 15일부터 전 국민 무료 AI 쓴다…정부 ‘모두의 AI’ 예정대로 개시 - 뉴스톱",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vdXdfb1Y1eWVWdEdfLWFNUFVWdGdSUGVUMDJoNGQyeE1wZ1ZmdTBQWlZZcDRBV1hVbkxrbGdzTlZ0TlhLNnM3VDMwRjBLWTV5M1c1YWRUYVppRUtNalE?oc=5",
-      "source": "뉴스톱",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "김천모암초 「2026 김천모암 AI 대축제」운영",
-      "full_title": "김천모암초 「2026 김천모암 AI 대축제」운영 - 김천신문",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmVzloTVBWTGQ0azVVcGdZTjRtQ1MzM3MxN2wtbldMeWFQVFRtREFVbS1kYXpBWW9qU1FmR1lnanVZQ3JjQW9rVFFtZ2RTRUtvYUhjdg?oc=5",
-      "source": "김천신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "브이캣, 국립박물관문화재단과 협업…생성형 AI로 '뮷즈' 홍보",
-      "full_title": "브이캣, 국립박물관문화재단과 협업…생성형 AI로 '뮷즈' 홍보 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3d0F4VEduM1l1Njd1TWxXaFktdy1OdlkzUC1YNDdyNV8tV2ZVNGgxRXFOclRSWUw2VWNCS1hSWHpJQTZLY2oyLXRiNXNJdU5WcjhjZEd3?oc=5",
-      "source": "지디넷코리아",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "고양시, AI 시대 대응 위한 사회복지 종사자 역량강화 교육 실시",
-      "full_title": "고양시, AI 시대 대응 위한 사회복지 종사자 역량강화 교육 실시 - 누리일보",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Danc2aW1xeEMwYzdmUkZyTHJ0SVVOdUJfdWlKOU82blMyakt5WnZtSWN5aFM4cGs1YkZjanNFQTJ3SEp2aUJYOGRCZXJQUl9Lei0wa3VHYVFhU252?oc=5",
-      "source": "누리일보",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "아톰 컴퓨팅, 엔비디아 기반 AI 에이전트 구축…양자컴퓨터 개발 가속",
-      "full_title": "아톰 컴퓨팅, 엔비디아 기반 AI 에이전트 구축…양자컴퓨터 개발 가속 - 양자신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YMi1HN1JxRXhERHc0V0sydjY5UVdpYjBJY0NRLXMzRXZsWW1DcFlRWFRXa2V6YUl6WU9VdFhhRV9xRFZyVEZlTmdLS2xEaTJJTy1XMkZBeVRPRTFnVDVYXzB1NEdWUUdBX0Vhck1acw?oc=5",
-      "source": "양자신문",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "울산항만공사, 해운물류 디지털 전환 이끌 인재 발굴…AI 기술 산업현장 접목",
-      "full_title": "울산항만공사, 해운물류 디지털 전환 이끌 인재 발굴…AI 기술 산업현장 접목 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcUIyNDI5LTF6cldYVlJKbEZzb0picXJwTlNHbmQxZ09SQmE3elFNWDRMRUplOEZ0MjdyNVNtU0IxSTV5SWkyNGV3d3pfMF9NdU54dnV0c2J6QdIBWEFVX3lxTE54N3dmQVRHQjBaSjBBNjExY0FLNjFIcU5NZHFvanRLR2NTRzByTmpGOU9hNFhmMXRzeWtsdkNrQm5DQWhQazIxLTNsMjlkQmNBLTRXNFh2c2g?oc=5",
-      "source": "아주경제",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "경북도, 지역산업·도민 생활에 AI 접목한다…‘2026 경상북도 미래예측포럼’ 개최",
-      "full_title": "경북도, 지역산업·도민 생활에 AI 접목한다…‘2026 경상북도 미래예측포럼’ 개최 - 이로운넷",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLM0E3RFhqc0l2Y3pDOGoydDd2NHAxZWNYcDFRNVR3OEE5SUFudDY5XzFoc2NYWEE2bkVQSTg3WG9xV1VYaUdmTWJ2Vi1HNjZyU3RSMGJrX0Jxd0Y0OV9POGZqUExSQQ?oc=5",
-      "source": "이로운넷",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "울산항만공사, 인공지능·정보통신기술 융합 인재 양성 박차",
-      "full_title": "울산항만공사, 인공지능·정보통신기술 융합 인재 양성 박차 - 중도일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVenlFOUxaakFnekx2OWNjMHV1LU9vOWM5Njh1T3pvS2NZZGZxUTZ3dHhIWWdfa0otZ1B5ZllJRVptNlpzS0tsN0oydDVlejZ4YU40ejhkMHQtVGpHYW9OdFE3WUM?oc=5",
-      "source": "중도일보",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "SKT, 독립운동가 1만8776명 AI로 재조명…대한민국광고대상 대상",
-      "full_title": "SKT, 독립운동가 1만8776명 AI로 재조명…대한민국광고대상 대상 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVnl0Mi1SWEhFdjN3QVFsOXJMbEFQQzVkRy1sNFdlYkNLTS1JQklpY0VYYWVxZzc3V0w3cTZobUhDVlFPOTBOR0Z3RWtXOXpzQXV0dG5zU2pnSjdvODhCZTlMWjM?oc=5",
-      "source": "매일일보",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "AI 해킹 사고 급증…해커도 업무 과부하?[박신영의 월가 아나토미]",
-      "full_title": "AI 해킹 사고 급증…해커도 업무 과부하?[박신영의 월가 아나토미] - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcjNaMUhtWGVPeU05OU4tVm9fLUxBaFhwUUJCR1RDa29GQldYZml1SU42X1NFenpYSXJkVVhITmdFMld4SXpBcFJDdWJyaV9NYXlxRExBRDkwQQ?oc=5",
-      "source": "한국경제",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "오유경 식약처장 AI 기술에 AI로 대응… 가짜 의사 광고부터 신약 심사·마약 감시까지",
-      "full_title": "오유경 식약처장 AI 기술에 AI로 대응… 가짜 의사 광고부터 신약 심사·마약 감시까지 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15a183Mkp3OGluTkNKaWZzbnpzbEpacmNiUEFMU2pITmYtSHlCaHg1MFlTTWxmcGVnN3RsWFBVbWU4bXhWSnc1MTB3WWtGcEg5OXhOOGdRQlo4d9IBWEFVX3lxTE9FS3hBX0xIZ1dOS2FVMjd2VnFhUzczVThWQ2pJWkZCME1VVkRSTG1LVElVekQ4RlQwWkJPZ2JLOXlVeDFqSi1ocmFKVjFiTXNOOVN6OU91eTU?oc=5",
-      "source": "아주경제",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "인공 피부 입은 고양이 로봇…집사 손길에 \"야옹\"",
-      "full_title": "인공 피부 입은 고양이 로봇…집사 손길에 \"야옹\" - 사이언스타임즈",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3ZUaEpUNEd4XzdDck80eVBWVzZRNFpob29kN2RzOWFicFlianVXS3c3N2w0Wi1teFdRcm53enlKYkQ1cWl5SEpUR1d3SEhCeDBBczU1UWhHV1dIRnhXbHZMaTRSbllNdXNCT2ltNTc2RlBhOUtBVnpoU2cwa3RqSzFvMkpEVWx0RWt1WGhvMA?oc=5",
-      "source": "사이언스타임즈",
-      "pub_date": "2026-12-01",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "인천시설공단, 인공지능 기술 활용한 인천가족공원 묘지·산림지역 화재 대응체계 강화",
-      "full_title": "인천시설공단, 인공지능 기술 활용한 인천가족공원 묘지·산림지역 화재 대응체계 강화 - 경인매일",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnQVZQY0RZZTJJT1BNMGROVmRTdFd3U3J6RkpvTnJjeHZGcmxmdVFKVmpTdkxNTVZjbS10Wk1yUWE0N3BhSjR0NzNUNThtemJZaThUUDNpem9qdGt3a01iQjdyMDEwVWF5?oc=5",
-      "source": "경인매일",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "전남대 인공지능 부트캠프 학생들, 전국 경진대회서 ‘교육부장관상’ 쾌거",
-      "full_title": "전남대 인공지능 부트캠프 학생들, 전국 경진대회서 ‘교육부장관상’ 쾌거 - 뉴스체인지",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wZ05EOWZmdlFmX0Frc1AwTkxmMDEwUlBFelEzUjZXM2p2dkRoRXM4NFZ2QUQ3eTl1bjdiSnVHMERmbk9FbkJTVDg3Yw?oc=5",
-      "source": "뉴스체인지",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "[스케치] KB국민은행, AI 금융혁신과 포용금융으로 고객 신뢰 넓힌다",
-      "full_title": "[스케치] KB국민은행, AI 금융혁신과 포용금융으로 고객 신뢰 넓힌다 - kjtimes",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OWGhkRGU2aEFyQVRiS2dFcEZhZF81NlJUSTRrdElfdDZxSjM4dTR1NTU1S0hKWnhVakRlTlBmTExHeHlkdmluamxWb08yRzBMN0h1YnF1bXg2eXpuNFlF?oc=5",
-      "source": "kjtimes",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "대전정보문화산업진흥원, 서구와 지역기업 AI 기술 실증 추진",
-      "full_title": "대전정보문화산업진흥원, 서구와 지역기업 AI 기술 실증 추진 - 뉴스티앤티",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WUGhidElxaDdyalAtU3gwYlJEWTliNXhmc3Q3TzdDXzVONmVjTllGWjRVWW9JakFVWlNwN29heTVrenltdzN2ZkRmajFZZlJhcV90X3A5WnB6RXI5b1Z0Q0VtSkdHY1MzUnc?oc=5",
-      "source": "뉴스티앤티",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "왕숙신도시 AI 실증 무대로…남양주시, 글로벌 AI 허브 유치전",
-      "full_title": "왕숙신도시 AI 실증 무대로…남양주시, 글로벌 AI 허브 유치전 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6WEJNT3U1RkxjMzhybnZxR3ZaUFRyLVNsSlNzX1oxcmoxcG5uSmQ5Q1ZsaG02TGtwb003endPbjVYcjVLV1Zfb0ZGVFU1MWNHSWfSAVNBVV95cUxORFZ5Q01ON1h0UjFQaTRDSnhiYXowN1UtTWNYWWJ2RGJmd2Nfa1RHTUdiLW5QcHdhREpxWUxHckhiS2lLS3piNUxKbDFING9nOXhvdw?oc=5",
+      "title": "“우주 기술·AI 격차가 안보 좌우…민간기술 軍 도입해야”",
+      "full_title": "“우주 기술·AI 격차가 안보 좌우…민간기술 軍 도입해야” - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuaUxLd2xMeE9uc0ZHaGlmTXo5ZmVVZXlLdXNWVm5PMm1wcFVqOEhTTEZJc2p5UGg4ZFZJMlJFbUNFaEhvOHlhMVR4VVhXbVRYNUHSAVNBVV95cUxOeVBqUGxjVnZsOGxKcEFvRl9RWk9SalFwTENZMEc0RXRxU2wyaTZiZEc1WV9BT2pvX1E1NjRBTTRCZW90RjNQN1poT1ZWTnA1RXRuRQ?oc=5",
       "source": "서울경제",
-      "pub_date": "2026-12-02",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "대구대 학생팀, 음식점 리뷰 분석 AI로 산업기술진흥원장상",
-      "full_title": "대구대 학생팀, 음식점 리뷰 분석 AI로 산업기술진흥원장상 - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWlNNWhSSElrdlFsNTI4ZENMQW40TDljNmhnRHA4LTVkaUxtUHJnN255SnFoblBTSC1Pandkdm1Gb0FhMEhjN09TanB4N1F2a1kwODFyNzZERVAxMGRVNllsSDlibDBCelduZ0FtVnFqTHJfS25EOGFhV3JBZ2loaA?oc=5",
-      "source": "이데일리",
-      "pub_date": "2026-12-02",
+      "title": "AI 가수 머무르 지상파 1위…음원 점수 4883점 획득 : 연예",
+      "full_title": "AI 가수 머무르 지상파 1위…음원 점수 4883점 획득 : 연예 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PRXhnZlg0R1NaYU4wVjI3M0lpWWtEQkpVd3RxUG53N2JHRGs2RHBjSlRuSjJLRF85ay1XZjJiMjhJTXdyS1lvOUUtMA?oc=5",
+      "source": "재경일보",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "오썸피아, ‘제3회 대한민국 인공지능 혁신대상’ 수상자 선정…공간 AI 기술 혁신 성과",
-      "full_title": "오썸피아, ‘제3회 대한민국 인공지능 혁신대상’ 수상자 선정…공간 AI 기술 혁신 성과 - www.skedaily.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TWjdLQ2lYMlZ6bFZUMEVsY183TjFVNllSTUNFQkFMTFI2ZzdQZkZ5OXZyV3pKOXo2R0ZVdGg2bEtLZmc1M3RkUjFFM1pCZ0dWUm5Nb3lqRWc3bTVUMUEzMDBnck5nd2hHSVE?oc=5",
-      "source": "www.skedaily.com",
-      "pub_date": "2026-12-01",
+      "title": "베트남의 인터넷은 AI 물결에 직면하여 변화하고 있다.",
+      "full_title": "베트남의 인터넷은 AI 물결에 직면하여 변화하고 있다. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zb2tYNXJMOG9Vc1psbWRYRzRXTDFueVItTDdBVW15VXRrTFQtUElBc1l2bGVraGZGWmhoU0F4SXNyUXNoeFM3OTZTOG5mTU5RckE5RHFnY2x3NWhWcUpHYWM1Q29lLWlrVm92dkRNblRxY1FBUDduOWk4ZS15QQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-03",
       "keyword": "인공지능 AI 기술"
     },
     {
-      "title": "장병탁 서울대 교수, AI 시대 미래인재 역량 제시…교육부, 국제 인공지능 인재양성 포럼 개최",
-      "full_title": "장병탁 서울대 교수, AI 시대 미래인재 역량 제시…교육부, 국제 인공지능 인재양성 포럼 개최 - 한국강사신문",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlVmM3Q0QzXy10VmIxdkRfQUlXdXNrNk55NGhjUkcxbUVINHFkODRhc0xRc1ZEQ0EzSDNVU0NrbnM3Zk9xU1AzX1N6NExFVEdPZ2s4MG1NUjBrVUxYWUZxYWNyVFlIQkM0bGRqVFRFY0s?oc=5",
-      "source": "한국강사신문",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "경기도교육청, AI 행정혁신 성과공유 연수 개최…고경력 공무원도 업무자동화 역량 높인다",
-      "full_title": "경기도교육청, AI 행정혁신 성과공유 연수 개최…고경력 공무원도 업무자동화 역량 높인다 - 한국사회복지저널",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UajdZWVU4VnJNWGRzMXo4NVEtdGxNV2xKZzE1ZURHTHloSHVRMmk0TC1ucFVqTGlyQVFPeGJBczRxZDFGM2ZHT2c5bnFkNi1qRW1TZ1JlcWd2MmRSeVA1SWlaTGpYQ2F6OGFYdA?oc=5",
-      "source": "한국사회복지저널",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
-    },
-    {
-      "title": "수원특례시, 캐나다 퀘벡과 첨단산업 협력 확대 모색",
-      "full_title": "수원특례시, 캐나다 퀘벡과 첨단산업 협력 확대 모색 - 한스경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wNWNTUUZENFNBTU1nZkFlNkZnS29EZGFCVVc3SnFDQnBONXZla1FQelZUaG5wTVBZaWl5V0FvRkp5TDY1LXY2YkFubHVmNEk1WnFuZTY0T3JRTmg0OTF5LTdkcENubG1zSUVKSdIBb0FVX3lxTE5CYVdtZ0FIQ2tKVlhWZ25zVWt5ak9hOHRoRlBadFVTd3kyQXZRYVVLZi1BZ1ZRSkRoM1djUmlmQmh5dlpfTEZNQ043OXJqZzVMdzZENHJHVUw2TlFoMnNXS2dnNTlLMW1VZVRqUU9aQQ?oc=5",
-      "source": "한스경제",
-      "pub_date": "2026-12-02",
-      "keyword": "인공지능 AI 기술"
+      "title": "업스테이지, 한국어 최신성 벤치마크 2종 공개...LLM의 시간 감각 측정",
+      "full_title": "업스테이지, 한국어 최신성 벤치마크 2종 공개...LLM의 시간 감각 측정 - 더에이아이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpN2V2VFlfdjNLaWdUUnZNSFpQdjk0SzRIbWtIWnFsZ0Q3aGdzTTFZeUpOc3B2Q2Q0b0tBdmtvVHhvUGthSVpWM01mdl9EaC00di1qM1VUd01wNjlKblRVYno3Nnp5cDdMWEdz?oc=5",
+      "source": "더에이아이",
+      "pub_date": "2026-12-03",
+      "keyword": "생성형AI LLM"
     },
     {
       "title": "서울시, AI로 278만개 컬럼 분석... LLM기반 지자체 최초 기관 표준사전 제정",
-      "full_title": "서울시, AI로 278만개 컬럼 분석... LLM기반 지자체 최초 기관 표준사전 제정 - 사건의내막",
-      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE4xcE5MZHdJVjBHbWoyN0ZVaGxfdm1yVmZvQjg5N3VlenE2MTYxSThzNzFyMjNYN0Vqblk0M25n?oc=5",
-      "source": "사건의내막",
+      "full_title": "서울시, AI로 278만개 컬럼 분석... LLM기반 지자체 최초 기관 표준사전 제정 - 시사일보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xcUt2Y3dzWi15cXNtNkZRSGlzTS1mTEJZLWR2QnpzQjV2MWE5NnhuanA4QkM5ZTN0eTZjWS1Jb3EwdlE3Y1hRdUM0OEo?oc=5",
+      "source": "시사일보",
       "pub_date": "2026-12-02",
       "keyword": "생성형AI LLM"
     },
     {
-      "title": "최태원 회장 11월 온라인 관심도 20.5%↑…'2100조 AI 투자' 특강에 블로그 3.6배",
-      "full_title": "최태원 회장 11월 온라인 관심도 20.5%↑…'2100조 AI 투자' 특강에 블로그 3.6배 - 빅데이터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFcWd0YWhBMWNhd19CaWhUZU41d1h0d08tX1lmNTk2blYybjNuRWRSQUxyZDR2alFlS2tPTk00NGVuaVNoLWFhZHo3cjdTQTluMGpjZTc4SzdBVXpUNUROTFVPUkRnZ1B1SjM1Q1ZqQXM2RTBSVWloU09ldzQ?oc=5",
-      "source": "빅데이터뉴스",
-      "pub_date": "2026-12-01",
-      "keyword": "빅데이터 데이터분석 플랫폼"
-    },
-    {
-      "title": "삼성증권, 10대 증권사중 11월 온라인 관심도 1위...미래에셋증권·하나증권 순",
-      "full_title": "삼성증권, 10대 증권사중 11월 온라인 관심도 1위...미래에셋증권·하나증권 순 - 빅데이터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLMFZLR0FHbWM3TGhSRXlvb2djbE5BZUJ3VW5tNFQyTzhXc18tZzRGODQ3RjdoRDdDWnFnUGJoZllFeGM5enBaSnQ1NzlKSG9zOE12WVdQR19BRS1LQkFOMHJzQTBiM0lJNXNUWlZXMUY5SjZ4a19EaVN0OG4?oc=5",
-      "source": "빅데이터뉴스",
-      "pub_date": "2026-11-30",
-      "keyword": "빅데이터 데이터분석 플랫폼"
-    },
-    {
-      "title": "테크노트리, AI·MODaaS 솔루션으로 2026 성장 부문 챔피언 수상",
-      "full_title": "테크노트리, AI·MODaaS 솔루션으로 2026 성장 부문 챔피언 수상 - 스페셜타임스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oRjlpQmZLQU5wUm1MMWE5dDAzaFl1dnNJVFgwcTlZR3FTTWZHeERZRU1FSFVXcHFDaWtQU3dtTUJzTHBZdzhVUWR1dHMybUFybnV6SVdHLUM2cS1EeERUNnBCQk10N2NodXlFODB0bUlQUVE?oc=5",
-      "source": "스페셜타임스",
-      "pub_date": "2026-12-02",
-      "keyword": "IT거버넌스 디지털전환"
+      "title": "LifeStance Health, 제3자 업체 사이버 보안 침해 사고 공시",
+      "full_title": "LifeStance Health, 제3자 업체 사이버 보안 침해 사고 공시 - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yUC15bDkyT3A5THF1QmRXWVEtbGNEV0VxdE5LcmUzRGRGbGxUbHNBSHNudXJ4N3p2dG1peE1GMDl6U0tEQXFTbm5LTHo4M2ZJbngxZlJRSWx1Mk5MZGpjcVpDcmZoSE9QeFkxeVY5dm8?oc=5",
+      "source": "Investing.com 한국어",
+      "pub_date": "2026-12-03",
+      "keyword": "사이버보안 침해사고"
     },
     {
       "title": "\"스마트선박 사이버보안, 예방 넘어 사고 대응·복원력 확보 시급\"",
@@ -748,20 +708,20 @@
       "keyword": "사이버보안 침해사고"
     },
     {
-      "title": "공격 끝나도 모르는 내부망 침해…SK쉴더스, 중소기업 MDR 판 키운다",
-      "full_title": "공격 끝나도 모르는 내부망 침해…SK쉴더스, 중소기업 MDR 판 키운다 - 블로터",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xbGxkR0ZiUlE2dU5ZM0YweF93bm1oeVRVOEJYMlFyckExZlBuVmxrdUZIXzlZT09EcUVZdDQ3MmhoeGNzeTMzNGtXZ29hWngyOVpmYmlzSWIxM1ZNMGNWU21lYUJuTmM30gFsQVVfeXFMTmdTSHpvRnpvd3VqeWhnM1hoT1MxZGEyUThDNm9aNHdZX2J5Z0RJZnd2VXpoZ0toQnhvbW9MX252bDFKTUV5WHduWi14d0tGUjkwUjhrbjc3RjU1R0t0eG5IYUhBeV90TzZtZFV2?oc=5",
-      "source": "블로터",
-      "pub_date": "2026-12-02",
+      "title": "\"이렇게 심각한 적 없었다\"…AI 공격에 사이버보안 업계 비상",
+      "full_title": "\"이렇게 심각한 적 없었다\"…AI 공격에 사이버보안 업계 비상 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNU1PTnlnRGFWcW11Mjh2bTduMDlaVXh1b05sVXRtUzR4emdrZmZxUzhwVlhpeDNJYWZYLTdiZDBBYXVuOFQ4UzNNQWkyN0Z3VjNyU1lGVHd4XzZKYWJQS2RxNWZjYjFaSENXVlIxc2hzTkJrQXRaSS1VUTNqRExSeA?oc=5",
+      "source": "이데일리",
+      "pub_date": "2026-12-03",
       "keyword": "사이버보안 침해사고"
     },
     {
-      "title": "SK쉴더스, 법무법인 동인 협력 사이버보안 공동 대응체계 구축",
-      "full_title": "SK쉴더스, 법무법인 동인 협력 사이버보안 공동 대응체계 구축 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yVTNEQkhha1B1ODZ1TnlMX2R2NkUtZGtvYy1raGpBSU01eF9hMndtWWM0d2ZPaDR1UFpldGVlckhVX1h3QVNwRjNWY2w2RUlkWDZhLTFBR2ZWOUZnekg2U0NNNU8?oc=5",
-      "source": "매일일보",
-      "pub_date": "2026-11-30",
-      "keyword": "사이버보안 침해사고"
+      "title": "DOE의 제너시스 미션과 NVIDIA가 변혁적인 첫 해를 맞이하다",
+      "full_title": "DOE의 제너시스 미션과 NVIDIA가 변혁적인 첫 해를 맞이하다 - blockchain.news",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41bG1rTGZJNXR6U0pzQ1hDay1jblNBUnZ2MzI4QTlFcFhTWXNYZHVEelpETXRKdlRHVlAtbTFmcDNrVlRRY3pjNGlPc2RUNmR6TkoxVUxucnFqNGdtUlc2MllEeURWVlZIQVJreTNzemIxbUVjZXVPU3R1Mmw?oc=5",
+      "source": "blockchain.news",
+      "pub_date": "2026-12-02",
+      "keyword": "블록체인 양자컴퓨팅 디지털트윈"
     }
   ]
 }
