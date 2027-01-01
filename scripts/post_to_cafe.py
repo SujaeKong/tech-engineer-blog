@@ -135,6 +135,7 @@ def find_today_topic():
     title = ""
     category = ""
     tags = []
+    greeting = ""
     in_frontmatter = False
     for line in content.split("\n"):
         if line.strip() == "---":
@@ -148,6 +149,9 @@ def find_today_topic():
                 # [AI데이터분석, IT경영] → AI데이터분석
                 cat_raw = cat_raw.strip("[]")
                 category = cat_raw.split(",")[0].strip()
+            elif line.startswith("cafe_greeting:"):
+                # 선택 항목: 그 글의 카페 게시물 맨 위에만 넣을 인사말 (명절·새해 등)
+                greeting = line.split(":", 1)[1].strip().strip('"\'')
             elif line.startswith("tags:"):
                 tags_str = line.split(":", 1)[1].strip()
                 tags = [t.strip().strip("[]") for t in tags_str.split(",")]
@@ -157,6 +161,7 @@ def find_today_topic():
         "title": title,
         "category": category,
         "tags": tags,
+        "greeting": greeting,
         "content": content,
     }
 
@@ -229,6 +234,9 @@ def make_cafe_content(topic):
 
     # 카페 게시글 조합
     lines = []
+    if topic.get("greeting"):
+        lines.append(topic["greeting"])
+        lines.append("")
     lines.append(f"[{topic['category']}] 기술사 토픽 분석")
     lines.append("")
     lines.append(summary)
